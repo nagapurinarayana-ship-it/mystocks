@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:28:32+00:00",
+  "generated_at": "2026-11-29T18:52:07+00:00",
   "market_data_status": "partial-refresh",
   "available_quote_count": 2,
   "watchlist_size": 3,
@@ -28,7 +28,7 @@
         "fifty_two_week_low": 5.81,
         "fifty_two_week_high": 10.19,
         "currency": "INR",
-        "fetched_at": "2026-11-28T18:28:30+00:00",
+        "fetched_at": "2026-11-29T18:52:05+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
@@ -171,12 +171,6 @@
           "published": "2026-11-23 13:07 UTC"
         },
         {
-          "title": "Nila Infrastructures Reports FY26 Audited Results; Profit Rises to ₹2,699.11 Lakh - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVTBfY3Fld1lheTF5dm5UN1dWVmJ3QWVrNDV5VlFyUW0ybnE0ZnpudG9oT0owNmNtZ0xkZlVPQklGS3AzSVNXXzlQSUVuTFJIZHpTMWlMQ2w4UlNlUEljNVlpcXcwU05kM2loM0ZhS0JQQXRSTjJDbmRQZG5CTDVjQVhaSkRFd0N2TTBzYzlHenJYTWRZUTFxX2pEX2ZmNVVfRGRDQ3NqYllBMFVZSmc2WWdKU3gwOWdwTjRpT09OQk1xeTNHbk5HN2QzRU5OUU5WMkZzLVRKRGFienBsMGlfc003ODhQRGpoNnozeQ?oc=5",
-          "source": "scanx.trade",
-          "published": "2026-05-04 07:00 UTC"
-        },
-        {
           "title": "Nila Infrastructures Jumps 9.18% on ₹105 Cr Slum Redevelopment Deal - HDFC Sky",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcjJXcjFKdnEzMEQyNEd5RklBaDhpeEVoQW9oYy1Gb185TW00alVsNDNOTWg2bkQ4MW5rcWRrMDNjZTFzX0I1aXQ0cGxvVW9FWGxoYTloZnpmQXBEc0NRcldhZmtKVzU5Z2E2OUdQSFVoZUVRb0ZEdHpicWZIbFRDRzRMOG9aTG5vWTNFVllUY2lLeDAxUkYwTkFVMVAzVzFSSWc?oc=5",
           "source": "HDFC Sky",
@@ -193,6 +187,12 @@
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGJQeUNnNElZdUtaTjlmN2dyZzJtTFAxV29Fc1NHWHpNTWdVMWhORlA0cV93VmwyWlJxdnJvRHNMRGRaZzlxblU5UlRSR29hdXJjNmJSSDV3OUFnQVcwWEt3dUx3czBldTY2bEYxNUZyNm9kSVhqRzFLMHVhdUF5VG0zd2piTjg3bms2cVM4VzU?oc=5",
           "source": "Simply Wall St",
           "published": "2019-10-23 07:29 UTC"
+        },
+        {
+          "title": "Why Is Nila Infrastructures Share Price Falling Key Reasons - Univest",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0S0R5TWVFU1FTTGtOaWlkY1dlRGFVcTN6TjlPellRMUo4MjZ3a3JvdXNEd2dBeHYwYUREVTFSZ0JoX1FqMHlHMlNieEVuLVpLOGFWVU9NNUtnem51UXBQRy0tdy04dlMtNXkxSzNmd3Q5eVp1RHpGbWxQWUM?oc=5",
+          "source": "Univest",
+          "published": "2026-11-23 08:00 UTC"
         }
       ]
     },
@@ -219,7 +219,7 @@
         "fifty_two_week_low": null,
         "fifty_two_week_high": null,
         "currency": "INR",
-        "fetched_at": "2026-11-28T18:28:31+00:00",
+        "fetched_at": "2026-11-29T18:52:06+00:00",
         "price_source": "Yahoo Finance quote metadata"
       },
       "price_history": [],
@@ -301,7 +301,7 @@
         "previous_close": 7.06,
         "change_pct": 4.532577903682733,
         "market_cap": 1992207744.0,
-        "trailing_pe": 11.02985,
+        "trailing_pe": 11.546875,
         "price_to_book": 0.8525611,
         "return_on_equity": 0.07097,
         "debt_to_equity_pct": 76.617,
@@ -310,7 +310,7 @@
         "fifty_two_week_low": 6.41,
         "fifty_two_week_high": 8.47,
         "currency": "INR",
-        "fetched_at": "2026-11-28T18:28:32+00:00",
+        "fetched_at": "2026-11-29T18:52:06+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
@@ -424,10 +424,10 @@
           "published": "2026-04-20 05:28 UTC"
         },
         {
-          "title": "Madhav Infra Projects promoters execute inter-se share gift - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOekhkSlpydmZyU0ZqRTdBektHRWNHbkFPMXVYT2ZLQlR3T1JKQXJmSGhHZ2ZLVkpKV080X2R5UDh2eDZmT2tEb2FQVXJXTUo2N3hqS29ZU0N3alhqZ0ViSXo5TGstaXNPTENNRjRZcXM2RTE5M0JTQUlqR3IycUJsaHBteXlxOVpzRWpYbXR5UFFMeUcxZmt2aS1nYWpxTXUyVkZBYV9CZ1V2UV9vVzNMZmxFemgzejg?oc=5",
+          "title": "Madhav Infra Projects standalone PAT falls 35% YoY in Q1FY26 - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNEpqcGVTNXB1aXdINWIwb19qU3lTMFc3c2lMNjBMVnZQenc3UEFVdC02Mkhzcnh3OWI3OXMwdE5LTXdZR1YyRG40blBqUjQxMmE3V1dMM0V3d01FTkJjZThTeW8wdTdSb2o3clk2MHpzblpNT0ZoeUhrUnFiSUF5dVdrNUlMRXVZZ0IwOE55UmVndG1HbzhhZXBNVDdOZ2Y2U1BMLWtlc2ZWV25zOVFrZTB5bGtXNDV5ci1MNDJ0eC1henJFTVRxOWZTbk0?oc=5",
           "source": "scanx.trade",
-          "published": "2026-08-05 07:00 UTC"
+          "published": "2026-07-30 17:03 UTC"
         },
         {
           "title": "Madhav Infra Projects Ltd Share Price Today NSE/BSE Charts - Alice Blue",
