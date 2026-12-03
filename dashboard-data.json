@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:15:18+00:00",
+  "generated_at": "2026-12-03T12:52:13+00:00",
   "market_data_status": "partial-refresh",
   "available_quote_count": 2,
   "watchlist_size": 3,
@@ -15,12 +15,12 @@
       "research_score": 7.0,
       "review_as_of": "2026-08-31",
       "market": {
-        "price": 6.73,
-        "previous_close": 6.85,
-        "change_pct": -1.7518248175182327,
-        "market_cap": 2650874368.0,
-        "trailing_pe": 8.855264,
-        "price_to_book": 1.2617173,
+        "price": 6.67,
+        "previous_close": 6.8,
+        "change_pct": -1.9117647058823461,
+        "market_cap": 2627241216.0,
+        "trailing_pe": 8.776316,
+        "price_to_book": 1.2504687,
         "return_on_equity": 0.15527001,
         "debt_to_equity_pct": 7.1,
         "operating_cash_flow": -74961000.0,
@@ -28,12 +28,11 @@
         "fifty_two_week_low": 5.81,
         "fifty_two_week_high": 10.15,
         "currency": "INR",
-        "fetched_at": "2026-12-02T08:15:16+00:00",
+        "fetched_at": "2026-12-03T12:52:11+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
       "price_history": [
-        7.43,
         7.32,
         7.39,
         7.42,
@@ -122,7 +121,8 @@
         6.63,
         6.71,
         6.85,
-        6.73
+        6.8,
+        6.67
       ],
       "thesis": [
         "Established infrastructure/EPC business with a long operating history.",
@@ -171,12 +171,6 @@
           "published": "2026-11-23 13:07 UTC"
         },
         {
-          "title": "Nila Infrastructures Reports FY26 Audited Results; Profit Rises to ₹2,699.11 Lakh - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVTBfY3Fld1lheTF5dm5UN1dWVmJ3QWVrNDV5VlFyUW0ybnE0ZnpudG9oT0owNmNtZ0xkZlVPQklGS3AzSVNXXzlQSUVuTFJIZHpTMWlMQ2w4UlNlUEljNVlpcXcwU05kM2loM0ZhS0JQQXRSTjJDbmRQZG5CTDVjQVhaSkRFd0N2TTBzYzlHenJYTWRZUTFxX2pEX2ZmNVVfRGRDQ3NqYllBMFVZSmc2WWdKU3gwOWdwTjRpT09OQk1xeTNHbk5HN2QzRU5OUU5WMkZzLVRKRGFienBsMGlfc003ODhQRGpoNnozeQ?oc=5",
-          "source": "scanx.trade",
-          "published": "2026-05-04 07:00 UTC"
-        },
-        {
           "title": "Nila Infrastructures Jumps 9.18% on ₹105 Cr Slum Redevelopment Deal - HDFC Sky",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcjJXcjFKdnEzMEQyNEd5RklBaDhpeEVoQW9oYy1Gb185TW00alVsNDNOTWg2bkQ4MW5rcWRrMDNjZTFzX0I1aXQ0cGxvVW9FWGxoYTloZnpmQXBEc0NRcldhZmtKVzU5Z2E2OUdQSFVoZUVRb0ZEdHpicWZIbFRDRzRMOG9aTG5vWTNFVllUY2lLeDAxUkYwTkFVMVAzVzFSSWc?oc=5",
           "source": "HDFC Sky",
@@ -193,6 +187,12 @@
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU3JBOG1vTUhNZ0xza2RGOWJBWFFSNzhoNmp0dE1JS0tIVVFyS180QTMyVjRTXzZ2VmU2QTFDckJ0dmNmSnZlVEpDb0d4bjQwU1FoNzBPbHpVVWFqN0RMUXd2WXprN0h5eVdqZU9CVDJIWVVsbEtMN0dxclczeV9SVWotZlJpaW9WVWxNVA?oc=5",
           "source": "Simply Wall St",
           "published": "2019-03-13 10:47 UTC"
+        },
+        {
+          "title": "Nila Infrastructures Share Price Target 2027, 2028 and 2030 - Univest",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUnpnYWVKZk5uR3BMdHZGN3VPSzh1RWJDSVhzdDAxZFREQkxSamtha3Z5WFE2UXFDVVhsTU9Yb2I3cG1xTDIyOFMxTkZEdnUwa2xqU2RyWFhhTk9aY0FrQTFFS2JWYUdOdVZqRHpDaDY0ejVLMW1MTEw3bGFPQzRDM1QtMHhjdw?oc=5",
+          "source": "Univest",
+          "published": "2026-11-23 08:00 UTC"
         }
       ]
     },
@@ -219,7 +219,7 @@
         "fifty_two_week_low": null,
         "fifty_two_week_high": null,
         "currency": "INR",
-        "fetched_at": "2026-12-02T08:15:17+00:00",
+        "fetched_at": "2026-12-03T12:52:12+00:00",
         "price_source": "Yahoo Finance quote metadata"
       },
       "price_history": [],
@@ -297,12 +297,12 @@
       "research_score": 6.2,
       "review_as_of": "2026-08-31",
       "market": {
-        "price": 7.92,
-        "previous_close": 7.68,
-        "change_pct": 3.125,
-        "market_cap": 2135086080.0,
-        "trailing_pe": 11.820895,
-        "price_to_book": 0.9137056,
+        "price": 7.97,
+        "previous_close": 7.91,
+        "change_pct": 0.7585335018963191,
+        "market_cap": 2148564992.0,
+        "trailing_pe": 11.895522,
+        "price_to_book": 0.9194739,
         "return_on_equity": 0.07097,
         "debt_to_equity_pct": 76.617,
         "operating_cash_flow": 1089889024.0,
@@ -310,7 +310,7 @@
         "fifty_two_week_low": 6.41,
         "fifty_two_week_high": 8.47,
         "currency": "INR",
-        "fetched_at": "2026-12-02T08:15:18+00:00",
+        "fetched_at": "2026-12-03T12:52:13+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
@@ -385,7 +385,9 @@
         7.06,
         7.38,
         7.68,
-        7.92
+        7.69,
+        7.91,
+        7.97
       ],
       "thesis": [
         "Infrastructure business with renewable/solar exposure.",
