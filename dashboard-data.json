@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:26:40+00:00",
+  "generated_at": "2026-12-05T18:57:48+00:00",
   "market_data_status": "partial-refresh",
   "available_quote_count": 2,
   "watchlist_size": 3,
@@ -15,12 +15,12 @@
       "research_score": 7.0,
       "review_as_of": "2026-08-31",
       "market": {
-        "price": 6.67,
-        "previous_close": 6.8,
-        "change_pct": -1.9117647058823461,
-        "market_cap": 2662691072.0,
-        "trailing_pe": 8.894737,
-        "price_to_book": 1.2673416,
+        "price": 6.76,
+        "previous_close": 6.67,
+        "change_pct": 1.3493253373313419,
+        "market_cap": 2678446848.0,
+        "trailing_pe": 8.947369,
+        "price_to_book": 1.2748407,
         "return_on_equity": 0.15527001,
         "debt_to_equity_pct": 7.1,
         "operating_cash_flow": -74961000.0,
@@ -28,12 +28,11 @@
         "fifty_two_week_low": 5.81,
         "fifty_two_week_high": 10.15,
         "currency": "INR",
-        "fetched_at": "2026-12-04T19:26:38+00:00",
+        "fetched_at": "2026-12-05T18:57:46+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
       "price_history": [
-        7.32,
         7.39,
         7.42,
         7.39,
@@ -122,7 +121,8 @@
         6.71,
         6.85,
         6.8,
-        6.67
+        6.67,
+        6.76
       ],
       "thesis": [
         "Established infrastructure/EPC business with a long operating history.",
@@ -219,7 +219,7 @@
         "fifty_two_week_low": null,
         "fifty_two_week_high": null,
         "currency": "INR",
-        "fetched_at": "2026-12-04T19:26:39+00:00",
+        "fetched_at": "2026-12-05T18:57:47+00:00",
         "price_source": "Yahoo Finance quote metadata"
       },
       "price_history": [],
@@ -268,6 +268,12 @@
           "published": "2026-11-20 08:00 UTC"
         },
         {
+          "title": "Top 39 Gold Stocks To Buy In India December 2026 - Samco",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15R2dHNW1LcXE5aVVZTUFnbVhGX0YtZDg1cXNoeER4S2UzTXk1c2ZPVmRLaWdzSUJKYlNhOWN1SFV6UUNIVlNCdm11T1NFRU9PVHJlYmVyUzdiTEVaYWVwT1F3TnpfR2ZGdGxZ?oc=5",
+          "source": "Samco",
+          "published": "2026-12-03 06:51 UTC"
+        },
+        {
           "title": "Ashapuri Gold Ornament (AGOL) Share: A Small Jewellery Wholesaler Explained - Kalkine India",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWjR0MFRReGhYdUlhbmpmdTJLLUlvNENTRUVvMG9XSm9PU0NTWnJFYXN0cXV2MkZXZkVpNTAxMGlNWXlmQnkyTWJIUVF6aHRGWWhTNXpobS1jMWRsbUV2eHBKWGpLb1NOZmxId2FSQklvcC0wZE42V0tqT2lMY282QTZsd0RMY2pDWHVzWXRXdzJ4T0hTRlUwUlpnUEsyVTdNNU1ZX2RTM1d3a0RTdG9GSkhPay1LSzFFUXlJ?oc=5",
           "source": "Kalkine India",
@@ -278,12 +284,6 @@
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YRlZEYnkxRG00TXY0aWg4V3ZPZVh3Tzl6X08xX2IyeGpyMnVKdTcwNlhxRHlDelNDTldaa01rUW5uMnFqcnppWlNJZGRSd210QzVRaDJtM1pveWJXaWgyM2xBOGVHU0NxMzlsdW5Nd3U4d3ROYkZZUHF3dWw?oc=5",
           "source": "Alice Blue",
           "published": "2026-10-21 04:19 UTC"
-        },
-        {
-          "title": "Ashapuri Gold Ornament Ltd. Share Price Today - Ashapuri Gold Ornament Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUFc1VWdEMFc2N0xzU1VUUHpKeDZPQlVyNDBpeTMxcjBrSDNhV3ZwZkJOSEtldG8zME1mTEZZX01mSXVTTzZkNnNoOFZVQ0hxaUZCOFJzR1hoUzJsSmxyQWRkc1JNUV9GT2J4MnV2VlRSY2lhVVpGSUx3MWtVX0FneF9lV19lN2hMSVFaa29B?oc=5",
-          "source": "CNBC TV18",
-          "published": "2026-01-18 12:32 UTC"
         }
       ]
     },
@@ -297,12 +297,12 @@
       "research_score": 6.2,
       "review_as_of": "2026-08-31",
       "market": {
-        "price": 7.97,
-        "previous_close": 7.91,
-        "change_pct": 0.7585335018963191,
-        "market_cap": 2256397568.0,
-        "trailing_pe": 12.492537,
-        "price_to_book": 0.96562064,
+        "price": 8.37,
+        "previous_close": 7.97,
+        "change_pct": 5.018820577164362,
+        "market_cap": 2234831104.0,
+        "trailing_pe": 12.373134,
+        "price_to_book": 0.9563913,
         "return_on_equity": 0.07097,
         "debt_to_equity_pct": 76.617,
         "operating_cash_flow": 1089889024.0,
@@ -310,7 +310,7 @@
         "fifty_two_week_low": 6.41,
         "fifty_two_week_high": 8.47,
         "currency": "INR",
-        "fetched_at": "2026-12-04T19:26:40+00:00",
+        "fetched_at": "2026-12-05T18:57:48+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
@@ -387,7 +387,8 @@
         7.68,
         7.69,
         7.91,
-        7.97
+        7.97,
+        8.37
       ],
       "thesis": [
         "Infrastructure business with renewable/solar exposure.",
