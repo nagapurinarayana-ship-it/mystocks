@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:44:12+00:00",
+  "generated_at": "2026-12-13T02:19:33+00:00",
   "market_data_status": "partial-refresh",
   "available_quote_count": 2,
   "watchlist_size": 3,
@@ -15,9 +15,9 @@
       "research_score": 7.0,
       "review_as_of": "2026-08-31",
       "market": {
-        "price": 6.91,
-        "previous_close": 6.95,
-        "change_pct": -0.575539568345329,
+        "price": 6.82,
+        "previous_close": 6.91,
+        "change_pct": -1.302460202604916,
         "market_cap": 2690263296.0,
         "trailing_pe": 9.106667,
         "price_to_book": 1.2804649,
@@ -28,12 +28,11 @@
         "fifty_two_week_low": 5.81,
         "fifty_two_week_high": 10.0,
         "currency": "INR",
-        "fetched_at": "2026-12-12T03:44:11+00:00",
+        "fetched_at": "2026-12-13T02:19:32+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
       "price_history": [
-        7.38,
         7.66,
         7.53,
         7.51,
@@ -122,7 +121,8 @@
         7.02,
         6.92,
         6.95,
-        6.91
+        6.91,
+        6.82
       ],
       "thesis": [
         "Established infrastructure/EPC business with a long operating history.",
@@ -189,10 +189,10 @@
           "published": "2022-03-25 09:18 UTC"
         },
         {
-          "title": "Nila Infrastructures Ltd Share Price Today NSE/BSE Charts - Alice Blue",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlU3FJX0NaNWtibzh5X2FpeVNaMHUxTG1OLWJEZVZSejdHREZobm90QzczcUhlMjJTSDBFMFl3YzQwUklnVExMRjN2N3N3Vnp3RFJUQlViOEU0Z2VzOW05RVlZYXVDcm5tRjJ3MlAzSjBSVjg4N1NUbHZ3?oc=5",
-          "source": "Alice Blue",
-          "published": "2026-09-07 23:02 UTC"
+          "title": "Nila Infrastructures (BSE:530377) - Stock Analysis - Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU3JBOG1vTUhNZ0xza2RGOWJBWFFSNzhoNmp0dE1JS0tIVVFyS180QTMyVjRTXzZ2VmU2QTFDckJ0dmNmSnZlVEpDb0d4bjQwU1FoNzBPbHpVVWFqN0RMUXd2WXprN0h5eVdqZU9CVDJIWVVsbEtMN0dxclczeV9SVWotZlJpaW9WVWxNVA?oc=5",
+          "source": "Simply Wall St",
+          "published": "2019-03-13 10:47 UTC"
         }
       ]
     },
@@ -219,7 +219,7 @@
         "fifty_two_week_low": null,
         "fifty_two_week_high": null,
         "currency": "INR",
-        "fetched_at": "2026-12-12T03:44:12+00:00",
+        "fetched_at": "2026-12-13T02:19:32+00:00",
         "price_source": "Yahoo Finance quote metadata"
       },
       "price_history": [],
@@ -297,9 +297,9 @@
       "research_score": 6.2,
       "review_as_of": "2026-08-31",
       "market": {
-        "price": 7.49,
-        "previous_close": 7.88,
-        "change_pct": -4.949238578680204,
+        "price": 7.84,
+        "previous_close": 7.49,
+        "change_pct": 4.672897196261672,
         "market_cap": 2102736256.0,
         "trailing_pe": 11.641791,
         "price_to_book": 0.8998616,
@@ -310,7 +310,7 @@
         "fifty_two_week_low": 6.41,
         "fifty_two_week_high": 8.77,
         "currency": "INR",
-        "fetched_at": "2026-12-12T03:44:12+00:00",
+        "fetched_at": "2026-12-13T02:19:33+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
@@ -392,7 +392,8 @@
         8.53,
         8.33,
         7.88,
-        7.49
+        7.49,
+        7.84
       ],
       "thesis": [
         "Infrastructure business with renewable/solar exposure.",
@@ -445,16 +446,16 @@
           "published": "2026-01-03 15:50 UTC"
         },
         {
-          "title": "Madhav Infra Projects Share Price update after 13.57% gain - Univest",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOXJKRV93SHRyMEN6UjNQYzR1Q3VhMzZ0WlB6cmNheE5mc1ViYkx0S0xqdUJyaG44LUZyZXJ0d3lyWF9Dc2M2RDRlR1BlWHpMT2NBNGFESno2bEIyWlNzcDFjejBpZW9SSS1VTkxjM0lRM1F6a3JRcGM1M3dFMWNaMV8tQTVDVzlseHdCMlhSWnp5dw?oc=5",
+          "title": "Madhav Infra Projects Share Price Falls 2.49% After Q1 Results - Univest",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb0dQc1ZpV1ZFcHNpVUJDU1lXSGp5b2NZMkNPTEcxbGI2dnhCbUtNVVhBY29zUTlNeE9qMWhCeUhOLXZub3hTWnhFQnFqT3ZHQ1UzZ1BGSGtaRjF3OUdhN2Z1OUExQm02blVzblhuNklfd19YTmFTVEUyMm96N1l2Q3FMWWgyeTg?oc=5",
           "source": "Univest",
-          "published": "2026-08-26 07:00 UTC"
+          "published": "2026-07-31 07:00 UTC"
         },
         {
-          "title": "Madhav Infra Projects acquires 100% stake in MSK Projects (I) - Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFBU2FZUERJWHVSbFFSZ0cyV0toQlQwLTV3b1ZuZU5JYXltN2pwSVBUN1pDc2dWZG5PdEZWLU5ndFZjMDRSeTBBY1pLeW9MeUtTRkRaUzdoa2YzV1F3VlFxYVRaTjdFUTFMd1JzWHpCYlZnV2ZxZVRCT2lKWWRPMjdmSHNGOVBIRXdNc1hsWDVxYlJ2RFY4U0hjQXEzQ1JNYmFzOGdiMUxVeFMtUkE2Z0Zqb2FKNWtIczNBNFZVcjVPVExzVTVJUGFJR19rNHdqSFVqOHRlRdIB3AFBVV95cUxPWWFfVURPN2FRaEl4elA0MVN3MGlBajhkUTlBWTZaWl9zWDV6dTNoTHlDdUdQeXpQRVl4V1BfVDVzUE02U0RZM3pYcjkzU0dyekJIakN5YXlONktFRmljenhoYloybmNjNFZEYnJVT3oxUXFIZkQzVmdJQ2UxQU1BMEI4blJxMmM0UE1NYUxkRU5tTG5TazBuYno3aHBGaHJHdWVOeV9MUktoRzNiNEdlTF9ib0cxd3lMM2tBdzB3X29nZTFqdEo0UFV1NzdUMUNmSkd0ekJXSW1FRXhx?oc=5",
-          "source": "Business Standard",
-          "published": "2025-04-10 07:00 UTC"
+          "title": "Madhav Infra Projects Ltd. Share Price Today | Madhav Infra Live NSE/BSE - Value Research",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRHVEQUVWVG9zWmNjWUJUdjJldTNhazFNemJkdW84ZkIxQkstMmxKT2QyTFRaZWtHbl9WZUo4WW5LZG5wQ2QtX0p2amhMVUVCRU12TVVaQXRPVWhlcEFtNjBiXy1VaVlZUnFHWVhXWG03MGtRd1ktSkhJY0dVYS1YRXpn?oc=5",
+          "source": "Value Research",
+          "published": "2022-03-25 08:42 UTC"
         }
       ]
     }
