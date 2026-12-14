@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:19:33+00:00",
+  "generated_at": "2026-12-14T02:11:05+00:00",
   "market_data_status": "partial-refresh",
   "available_quote_count": 2,
   "watchlist_size": 3,
@@ -28,7 +28,7 @@
         "fifty_two_week_low": 5.81,
         "fifty_two_week_high": 10.0,
         "currency": "INR",
-        "fetched_at": "2026-12-13T02:19:32+00:00",
+        "fetched_at": "2026-12-14T02:11:03+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
@@ -219,7 +219,7 @@
         "fifty_two_week_low": null,
         "fifty_two_week_high": null,
         "currency": "INR",
-        "fetched_at": "2026-12-13T02:19:32+00:00",
+        "fetched_at": "2026-12-14T02:11:04+00:00",
         "price_source": "Yahoo Finance quote metadata"
       },
       "price_history": [],
@@ -268,6 +268,12 @@
           "published": "2026-10-19 09:22 UTC"
         },
         {
+          "title": "Ashapuri Gold Share Price: NSE Trading Starts Oct 2026 - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaU9pb0lpT2FQSFJ4di00N2xCcTJiMzMzZlo2UWJXYWZmMDY3RmRnNkJReGMwR0tCRzI5M1VsTDRvS0duX09iSkp5dnhlZzlBVE1VMTdBSmp4VVNtM1JmZ3ZXaXBzNFZieTlwT1Vzb1lBcGRNRUpKelBmdFJaQW80Rm1fSmM5M0hQaGNrQkUzbFlQRFJ0MWkxVkZjTUJfSkVybDI3eDNR?oc=5",
+          "source": "Multibagg AI",
+          "published": "2026-10-09 07:00 UTC"
+        },
+        {
           "title": "AGOL Share Price Today - Ashapuri Gold Ornament Stock Analysis - Equitypandit",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TYkZfT3hvbU9fRnlva1ZtZVFmRm9qTW5ZR3RNUFRIdVlWZER3Q0ptajJRUnp4a2Q3SEczUkxRTzJQTi1iTEpXaC1JbGNnY1U0aFk0em5Xa3Y?oc=5",
           "source": "Equitypandit",
@@ -278,12 +284,6 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15R2dHNW1LcXE5aVVZTUFnbVhGX0YtZDg1cXNoeER4S2UzTXk1c2ZPVmRLaWdzSUJKYlNhOWN1SFV6UUNIVlNCdm11T1NFRU9PVHJlYmVyUzdiTEVaYWVwT1F3TnpfR2ZGdGxZ?oc=5",
           "source": "Samco",
           "published": "2026-12-10 06:51 UTC"
-        },
-        {
-          "title": "Ashapuri Gold Ornament Share Price Rise in Jewellery Sector - Univest",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR1RZcGQtQmdSc2ItaGZsOExMY3lTNGlyd1VHQ0Z2SXFyWmJFVXRXTlJKS0dMQTBTQ0tHcGRDcEF5amdWSTRHUkxTTVBsdDFnMFFqOWdMd2tfTU9CczRJeWZSUWo3SEx0M25DUjZVWmNYemVuMmZRcUtjOElXX1VheUxUMXJxWlM3VlBJ?oc=5",
-          "source": "Univest",
-          "published": "2026-11-20 08:00 UTC"
         }
       ]
     },
@@ -310,7 +310,7 @@
         "fifty_two_week_low": 6.41,
         "fifty_two_week_high": 8.77,
         "currency": "INR",
-        "fetched_at": "2026-12-13T02:19:33+00:00",
+        "fetched_at": "2026-12-14T02:11:05+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
@@ -428,22 +428,10 @@
       "live_flags": [],
       "news": [
         {
-          "title": "Madhav Infra Projects Q2 FY27 Results Due Today - Multibagg AI",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV3BZM3ZTV3A5djcxSTJzUGdRSEcxdGpwNTk1WmVkVy1HYUN6c3BLTlhUVURkVnhWODFWTjNjM1EyYXVuWjdIN25PNE5HeWtPRzhUd3JFNkphd1RFbHJHMnRUOXBmalRjam1DMjZQNzFKRUg3VHpzalN6dmNOaFc2UkUwUXNhMVBYQkw2dlFQUlJPal9wakJDWm5xbWs?oc=5",
-          "source": "Multibagg AI",
-          "published": "2026-10-27 07:00 UTC"
-        },
-        {
           "title": "Madhav Infra Projects Ltd Share Price Today NSE/BSE Charts - Alice Blue",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91QnozWHFiT0tHZERaS1U5ZzZRd2RaRjhGVVR6TWg0UTZTZDA3TTBDeEk5dnFHNUlGZ1F4WWVYeEQ4QTRFb0tYX3V0Q2NXQ2ZsRkNWa1ZCcjlvRTczNVhZckVqWXJucm9zQ2k5QVUyR3Q3RXg5T2lRMnJsUQ?oc=5",
           "source": "Alice Blue",
           "published": "2026-09-05 04:14 UTC"
-        },
-        {
-          "title": "Madhav Infra Projects Ltd. Share Price Today - Madhav Infra Projects Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbm1JdFc3WU1OWkdNdm1GM19kNWFkeFZramp6VGxNUlhTa1RYTmtyNFZhRWhCLXlURE5DQUVfMnNpNW9INmRrQnhQOHBMaTRpYlFYV2JKSGMzU1VDeVdGT2JKZjA0V2FqUE5mc3NvaWlBT1FCUGplTzNkVVJJb2haYmNYVzdpMmx0OG1nRw?oc=5",
-          "source": "CNBC TV18",
-          "published": "2026-01-03 15:50 UTC"
         },
         {
           "title": "Madhav Infra Projects Share Price Falls 2.49% After Q1 Results - Univest",
@@ -452,10 +440,22 @@
           "published": "2026-07-31 07:00 UTC"
         },
         {
-          "title": "Madhav Infra Projects Ltd. Share Price Today | Madhav Infra Live NSE/BSE - Value Research",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRHVEQUVWVG9zWmNjWUJUdjJldTNhazFNemJkdW84ZkIxQkstMmxKT2QyTFRaZWtHbl9WZUo4WW5LZG5wQ2QtX0p2amhMVUVCRU12TVVaQXRPVWhlcEFtNjBiXy1VaVlZUnFHWVhXWG03MGtRd1ktSkhJY0dVYS1YRXpn?oc=5",
+          "title": "Madhav Infra Projects Ltd. Shareholding Pattern – Promoters, FIIs & DIIs - Value Research",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSVdXMUVkdWp2aVBCWmRoNFM3R2c1dl9uRGRMWjBxVWFvZ1dYLVFOR3p3SldVOVZzZTY1ZFRGZG1Ed0VwMzBHTnNaUnd4RHB1a0U3eWtJQjBBM3dGcnpWMGY5d0dKSllRU0VJc0hBTkd3cjZxRTEtYm1MN1hWYjZDZEgtNE8ycHVSMjNZWkhTV0U1ejg?oc=5",
           "source": "Value Research",
-          "published": "2022-03-25 08:42 UTC"
+          "published": "2026-08-30 14:50 UTC"
+        },
+        {
+          "title": "Madhav Infra Projects acquires 100% stake in MSK Projects (I) - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFBU2FZUERJWHVSbFFSZ0cyV0toQlQwLTV3b1ZuZU5JYXltN2pwSVBUN1pDc2dWZG5PdEZWLU5ndFZjMDRSeTBBY1pLeW9MeUtTRkRaUzdoa2YzV1F3VlFxYVRaTjdFUTFMd1JzWHpCYlZnV2ZxZVRCT2lKWWRPMjdmSHNGOVBIRXdNc1hsWDVxYlJ2RFY4U0hjQXEzQ1JNYmFzOGdiMUxVeFMtUkE2Z0Zqb2FKNWtIczNBNFZVcjVPVExzVTVJUGFJR19rNHdqSFVqOHRlRdIB3AFBVV95cUxPWWFfVURPN2FRaEl4elA0MVN3MGlBajhkUTlBWTZaWl9zWDV6dTNoTHlDdUdQeXpQRVl4V1BfVDVzUE02U0RZM3pYcjkzU0dyekJIakN5YXlONktFRmljenhoYloybmNjNFZEYnJVT3oxUXFIZkQzVmdJQ2UxQU1BMEI4blJxMmM0UE1NYUxkRU5tTG5TazBuYno3aHBGaHJHdWVOeV9MUktoRzNiNEdlTF9ib0cxd3lMM2tBdzB3X29nZTFqdEo0UFV1NzdUMUNmSkd0ekJXSW1FRXhx?oc=5",
+          "source": "Business Standard",
+          "published": "2025-04-10 07:00 UTC"
+        },
+        {
+          "title": "Madhav Infra Projects Rights Issue Plan: Key 2026 Updates - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZjB4cW5CSGwzWDBrMEdWNXYtY0Z0b0lmd25qTkVwUWpoVkpUNERFMG9QY3BKSGhIRXB5WktMVnJSLWp2SE45UHhvY0l3N0pyY0RQTHUwUGk3dWpnd2tWcTZmckhHT0lRU2pHeXBQMjhrd0FYVXBJdGlSRkJhNW9naWVfaERRYllyRG5CZm1fVk5vWXhqYnM0ME9ZVV9qeU1iZFc2VjB0ZTc?oc=5",
+          "source": "Multibagg AI",
+          "published": "2026-10-27 07:00 UTC"
         }
       ]
     }
