@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:11:05+00:00",
+  "generated_at": "2026-12-15T07:56:53+00:00",
   "market_data_status": "partial-refresh",
   "available_quote_count": 2,
   "watchlist_size": 3,
@@ -15,12 +15,12 @@
       "research_score": 7.0,
       "review_as_of": "2026-08-31",
       "market": {
-        "price": 6.82,
-        "previous_close": 6.91,
-        "change_pct": -1.302460202604916,
-        "market_cap": 2690263296.0,
-        "trailing_pe": 9.106667,
-        "price_to_book": 1.2804649,
+        "price": 6.74,
+        "previous_close": 6.82,
+        "change_pct": -1.1730205278592365,
+        "market_cap": 2654813184.0,
+        "trailing_pe": 8.986667,
+        "price_to_book": 1.263592,
         "return_on_equity": 0.15527001,
         "debt_to_equity_pct": 7.1,
         "operating_cash_flow": -74961000.0,
@@ -28,12 +28,11 @@
         "fifty_two_week_low": 5.81,
         "fifty_two_week_high": 10.0,
         "currency": "INR",
-        "fetched_at": "2026-12-14T02:11:03+00:00",
+        "fetched_at": "2026-12-15T07:56:51+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
       "price_history": [
-        7.66,
         7.53,
         7.51,
         7.63,
@@ -122,7 +121,8 @@
         6.92,
         6.95,
         6.91,
-        6.82
+        6.82,
+        6.74
       ],
       "thesis": [
         "Established infrastructure/EPC business with a long operating history.",
@@ -171,6 +171,12 @@
           "published": "2026-11-23 08:00 UTC"
         },
         {
+          "title": "Nila Infrastructures Secures Expanded Work Order from Ahmedabad Municipal Corporation for Gulbai Tekra Slum Rehabilitation Project - EquityBulls",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYTJZVHhqRjhEVU1SQUJYc2FOSDZuYWM0X2hvSlhqUXJBS2otdXVQSmIyZVJURzNFMzI5TzlCTEE3cEtjVXQzbjJjRXNIWDZLYjhZNjRfQndWU1FZUFAxMVhSdk1SSXJGVG5sbTZCRDdkR1VIS1FzR3k0azczM1E3NmFUcld1M3dPSUVXMjRnSThMdHk1d2NCbW5kUUd2TGV3emZJb1diLUQ3WHV3N1g4Z1dXd3hHSWU3ZU1qaw?oc=5",
+          "source": "EquityBulls",
+          "published": "2026-10-02 07:00 UTC"
+        },
+        {
           "title": "Nila Infrastructures Share Price Target 2026: Bull Case Rs 10.00, - Univest",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40djRDM2RSRTU5cllOM3JhSHpOMlZ6WkFuaXptcHhqbW1Rdjl6U0VRdmEzcG1lR1RiVzRMQ2g0NEtib0l6V1FOSE5uS1l5Mzc1SnRGS0hjVnpxMEZvY1Z6Y2ZrV1h4a1VFMjlieldKbDZIYk96TXNoLQ?oc=5",
           "source": "Univest",
@@ -187,12 +193,6 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lMjlWRTJyUWhVa0Q5akVmRXAwZVFhbzg2Qkxncm9USWhwLUlJZVlKMlI0NHNyTzVWaUVlZFprdENDMUxEcmVnWmxILUNsQ01zVDFxTFVPa1dYUHVhdV9oS0RWTERISUp6dXQ1THZ0SXJvSFhBQmFEZGlIMm41VzQ?oc=5",
           "source": "Value Research",
           "published": "2022-03-25 09:18 UTC"
-        },
-        {
-          "title": "Nila Infrastructures (BSE:530377) - Stock Analysis - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU3JBOG1vTUhNZ0xza2RGOWJBWFFSNzhoNmp0dE1JS0tIVVFyS180QTMyVjRTXzZ2VmU2QTFDckJ0dmNmSnZlVEpDb0d4bjQwU1FoNzBPbHpVVWFqN0RMUXd2WXprN0h5eVdqZU9CVDJIWVVsbEtMN0dxclczeV9SVWotZlJpaW9WVWxNVA?oc=5",
-          "source": "Simply Wall St",
-          "published": "2019-03-13 10:47 UTC"
         }
       ]
     },
@@ -219,7 +219,7 @@
         "fifty_two_week_low": null,
         "fifty_two_week_high": null,
         "currency": "INR",
-        "fetched_at": "2026-12-14T02:11:04+00:00",
+        "fetched_at": "2026-12-15T07:56:52+00:00",
         "price_source": "Yahoo Finance quote metadata"
       },
       "price_history": [],
@@ -256,22 +256,16 @@
       "live_flags": [],
       "news": [
         {
-          "title": "Ashapuri Gold Ornament gets NSE listing approval for Oct 12 trading - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamg4NlVNdWpNT1ozWGNVV1NvY1M2bFYxMC1ESFZOZjdoa2lxQ2Q3RlhIU1dMM0VNZWxfMTc2SzcwU3R0S1k2XzRwUXA4dkVNX3h2dmFDVEw3eWFzUEZIeVR2MWMtaVNIVzFmM0VLeWpicWp1RjhHS0VHSW9EYkpfRHEtRWdxTHYzMWlNTWFhbGpCbWk0WnZlTkwzbWRpMFJydEt2UklnSmp4dy1VdnF0QW9NV0o?oc=5",
-          "source": "scanx.trade",
-          "published": "2026-10-08 07:00 UTC"
-        },
-        {
           "title": "Ashapuri Gold Ornament Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWWdnY19hNEJvRkVMRmFfOGEybFY5dVF2cUpwWjBBUEh0NWNTWnQ0d01kQVptZkllTmNPNzAyalBCOWN4Sy1VMXUwV1lBOC1KUWJHSTYxZ1c4aEdpX1NZdmJES1c1d0NiakZIdzhyeUtENjg3T3AyTTZSc2pyOU5oMUpvRQ?oc=5",
           "source": "NDTV Profit",
           "published": "2026-10-19 09:22 UTC"
         },
         {
-          "title": "Ashapuri Gold Share Price: NSE Trading Starts Oct 2026 - Multibagg AI",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaU9pb0lpT2FQSFJ4di00N2xCcTJiMzMzZlo2UWJXYWZmMDY3RmRnNkJReGMwR0tCRzI5M1VsTDRvS0duX09iSkp5dnhlZzlBVE1VMTdBSmp4VVNtM1JmZ3ZXaXBzNFZieTlwT1Vzb1lBcGRNRUpKelBmdFJaQW80Rm1fSmM5M0hQaGNrQkUzbFlQRFJ0MWkxVkZjTUJfSkVybDI3eDNR?oc=5",
-          "source": "Multibagg AI",
-          "published": "2026-10-09 07:00 UTC"
+          "title": "Ashapuri Gold Ornament gets NSE listing approval for Oct 12 trading - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamg4NlVNdWpNT1ozWGNVV1NvY1M2bFYxMC1ESFZOZjdoa2lxQ2Q3RlhIU1dMM0VNZWxfMTc2SzcwU3R0S1k2XzRwUXA4dkVNX3h2dmFDVEw3eWFzUEZIeVR2MWMtaVNIVzFmM0VLeWpicWp1RjhHS0VHSW9EYkpfRHEtRWdxTHYzMWlNTWFhbGpCbWk0WnZlTkwzbWRpMFJydEt2UklnSmp4dy1VdnF0QW9NV0o?oc=5",
+          "source": "scanx.trade",
+          "published": "2026-10-08 07:00 UTC"
         },
         {
           "title": "AGOL Share Price Today - Ashapuri Gold Ornament Stock Analysis - Equitypandit",
@@ -280,10 +274,16 @@
           "published": "2026-10-13 01:07 UTC"
         },
         {
+          "title": "Ashapuri Gold Share Price: NSE Trading Starts Oct 2026 - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaU9pb0lpT2FQSFJ4di00N2xCcTJiMzMzZlo2UWJXYWZmMDY3RmRnNkJReGMwR0tCRzI5M1VsTDRvS0duX09iSkp5dnhlZzlBVE1VMTdBSmp4VVNtM1JmZ3ZXaXBzNFZieTlwT1Vzb1lBcGRNRUpKelBmdFJaQW80Rm1fSmM5M0hQaGNrQkUzbFlQRFJ0MWkxVkZjTUJfSkVybDI3eDNR?oc=5",
+          "source": "Multibagg AI",
+          "published": "2026-10-09 07:00 UTC"
+        },
+        {
           "title": "Top 39 Gold Stocks To Buy In India December 2026 - Samco",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15R2dHNW1LcXE5aVVZTUFnbVhGX0YtZDg1cXNoeER4S2UzTXk1c2ZPVmRLaWdzSUJKYlNhOWN1SFV6UUNIVlNCdm11T1NFRU9PVHJlYmVyUzdiTEVaYWVwT1F3TnpfR2ZGdGxZ?oc=5",
           "source": "Samco",
-          "published": "2026-12-10 06:51 UTC"
+          "published": "2026-12-14 06:51 UTC"
         }
       ]
     },
@@ -297,12 +297,12 @@
       "research_score": 6.2,
       "review_as_of": "2026-08-31",
       "market": {
-        "price": 7.84,
-        "previous_close": 7.49,
-        "change_pct": 4.672897196261672,
-        "market_cap": 2102736256.0,
-        "trailing_pe": 11.641791,
-        "price_to_book": 0.8998616,
+        "price": 8.2,
+        "previous_close": 7.84,
+        "change_pct": 4.591836734693877,
+        "market_cap": 2210568704.0,
+        "trailing_pe": 13.442622,
+        "price_to_book": 0.94600827,
         "return_on_equity": 0.07097,
         "debt_to_equity_pct": 76.617,
         "operating_cash_flow": 1089889024.0,
@@ -310,7 +310,7 @@
         "fifty_two_week_low": 6.41,
         "fifty_two_week_high": 8.77,
         "currency": "INR",
-        "fetched_at": "2026-12-14T02:11:05+00:00",
+        "fetched_at": "2026-12-15T07:56:53+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
@@ -393,7 +393,8 @@
         8.33,
         7.88,
         7.49,
-        7.84
+        7.84,
+        8.2
       ],
       "thesis": [
         "Infrastructure business with renewable/solar exposure.",
@@ -428,6 +429,12 @@
       "live_flags": [],
       "news": [
         {
+          "title": "Madhav Infra Projects standalone PAT falls 35% YoY in Q1FY26 - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNEpqcGVTNXB1aXdINWIwb19qU3lTMFc3c2lMNjBMVnZQenc3UEFVdC02Mkhzcnh3OWI3OXMwdE5LTXdZR1YyRG40blBqUjQxMmE3V1dMM0V3d01FTkJjZThTeW8wdTdSb2o3clk2MHpzblpNT0ZoeUhrUnFiSUF5dVdrNUlMRXVZZ0IwOE55UmVndG1HbzhhZXBNVDdOZ2Y2U1BMLWtlc2ZWV25zOVFrZTB5bGtXNDV5ci1MNDJ0eC1henJFTVRxOWZTbk0?oc=5",
+          "source": "scanx.trade",
+          "published": "2026-07-30 17:03 UTC"
+        },
+        {
           "title": "Madhav Infra Projects Ltd Share Price Today NSE/BSE Charts - Alice Blue",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91QnozWHFiT0tHZERaS1U5ZzZRd2RaRjhGVVR6TWg0UTZTZDA3TTBDeEk5dnFHNUlGZ1F4WWVYeEQ4QTRFb0tYX3V0Q2NXQ2ZsRkNWa1ZCcjlvRTczNVhZckVqWXJucm9zQ2k5QVUyR3Q3RXg5T2lRMnJsUQ?oc=5",
           "source": "Alice Blue",
@@ -440,22 +447,16 @@
           "published": "2026-07-31 07:00 UTC"
         },
         {
-          "title": "Madhav Infra Projects Ltd. Shareholding Pattern – Promoters, FIIs & DIIs - Value Research",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSVdXMUVkdWp2aVBCWmRoNFM3R2c1dl9uRGRMWjBxVWFvZ1dYLVFOR3p3SldVOVZzZTY1ZFRGZG1Ed0VwMzBHTnNaUnd4RHB1a0U3eWtJQjBBM3dGcnpWMGY5d0dKSllRU0VJc0hBTkd3cjZxRTEtYm1MN1hWYjZDZEgtNE8ycHVSMjNZWkhTV0U1ejg?oc=5",
+          "title": "Madhav Infra Projects Ltd. Share Price Today | Madhav Infra Live NSE/BSE - Value Research",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRHVEQUVWVG9zWmNjWUJUdjJldTNhazFNemJkdW84ZkIxQkstMmxKT2QyTFRaZWtHbl9WZUo4WW5LZG5wQ2QtX0p2amhMVUVCRU12TVVaQXRPVWhlcEFtNjBiXy1VaVlZUnFHWVhXWG03MGtRd1ktSkhJY0dVYS1YRXpn?oc=5",
           "source": "Value Research",
-          "published": "2026-08-30 14:50 UTC"
+          "published": "2022-03-25 08:42 UTC"
         },
         {
           "title": "Madhav Infra Projects acquires 100% stake in MSK Projects (I) - Business Standard",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFBU2FZUERJWHVSbFFSZ0cyV0toQlQwLTV3b1ZuZU5JYXltN2pwSVBUN1pDc2dWZG5PdEZWLU5ndFZjMDRSeTBBY1pLeW9MeUtTRkRaUzdoa2YzV1F3VlFxYVRaTjdFUTFMd1JzWHpCYlZnV2ZxZVRCT2lKWWRPMjdmSHNGOVBIRXdNc1hsWDVxYlJ2RFY4U0hjQXEzQ1JNYmFzOGdiMUxVeFMtUkE2Z0Zqb2FKNWtIczNBNFZVcjVPVExzVTVJUGFJR19rNHdqSFVqOHRlRdIB3AFBVV95cUxPWWFfVURPN2FRaEl4elA0MVN3MGlBajhkUTlBWTZaWl9zWDV6dTNoTHlDdUdQeXpQRVl4V1BfVDVzUE02U0RZM3pYcjkzU0dyekJIakN5YXlONktFRmljenhoYloybmNjNFZEYnJVT3oxUXFIZkQzVmdJQ2UxQU1BMEI4blJxMmM0UE1NYUxkRU5tTG5TazBuYno3aHBGaHJHdWVOeV9MUktoRzNiNEdlTF9ib0cxd3lMM2tBdzB3X29nZTFqdEo0UFV1NzdUMUNmSkd0ekJXSW1FRXhx?oc=5",
           "source": "Business Standard",
           "published": "2025-04-10 07:00 UTC"
-        },
-        {
-          "title": "Madhav Infra Projects Rights Issue Plan: Key 2026 Updates - Multibagg AI",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZjB4cW5CSGwzWDBrMEdWNXYtY0Z0b0lmd25qTkVwUWpoVkpUNERFMG9QY3BKSGhIRXB5WktMVnJSLWp2SE45UHhvY0l3N0pyY0RQTHUwUGk3dWpnd2tWcTZmckhHT0lRU2pHeXBQMjhrd0FYVXBJdGlSRkJhNW9naWVfaERRYllyRG5CZm1fVk5vWXhqYnM0ME9ZVV9qeU1iZFc2VjB0ZTc?oc=5",
-          "source": "Multibagg AI",
-          "published": "2026-10-27 07:00 UTC"
         }
       ]
     }
