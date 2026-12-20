@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:36:17+00:00",
+  "generated_at": "2026-12-20T15:50:14+00:00",
   "market_data_status": "partial-refresh",
   "available_quote_count": 2,
   "watchlist_size": 3,
@@ -28,7 +28,7 @@
         "fifty_two_week_low": 5.81,
         "fifty_two_week_high": 10.0,
         "currency": "INR",
-        "fetched_at": "2026-12-19T15:36:15+00:00",
+        "fetched_at": "2026-12-20T15:50:12+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
@@ -219,7 +219,7 @@
         "fifty_two_week_low": null,
         "fifty_two_week_high": null,
         "currency": "INR",
-        "fetched_at": "2026-12-19T15:36:16+00:00",
+        "fetched_at": "2026-12-20T15:50:13+00:00",
         "price_source": "Yahoo Finance quote metadata"
       },
       "price_history": [],
@@ -301,7 +301,7 @@
         "previous_close": 7.7,
         "change_pct": -1.2987012987013102,
         "market_cap": 2081169664.0,
-        "trailing_pe": 12.0625,
+        "trailing_pe": 12.655737,
         "price_to_book": 0.89063215,
         "return_on_equity": 0.07097,
         "debt_to_equity_pct": 76.617,
@@ -310,7 +310,7 @@
         "fifty_two_week_low": 6.41,
         "fifty_two_week_high": 8.77,
         "currency": "INR",
-        "fetched_at": "2026-12-19T15:36:17+00:00",
+        "fetched_at": "2026-12-20T15:50:14+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
