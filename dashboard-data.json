@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:50:14+00:00",
+  "generated_at": "2026-12-21T19:57:11+00:00",
   "market_data_status": "partial-refresh",
   "available_quote_count": 2,
   "watchlist_size": 3,
@@ -18,9 +18,9 @@
         "price": 6.67,
         "previous_close": 6.58,
         "change_pct": 1.3677811550151908,
-        "market_cap": 2635118848.0,
-        "trailing_pe": 8.92,
-        "price_to_book": 1.2542182,
+        "market_cap": 2674507776.0,
+        "trailing_pe": 9.053333,
+        "price_to_book": 1.2729658,
         "return_on_equity": 0.15527001,
         "debt_to_equity_pct": 7.1,
         "operating_cash_flow": -74961000.0,
@@ -28,7 +28,7 @@
         "fifty_two_week_low": 5.81,
         "fifty_two_week_high": 10.0,
         "currency": "INR",
-        "fetched_at": "2026-12-20T15:50:12+00:00",
+        "fetched_at": "2026-12-21T19:57:08+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
@@ -171,16 +171,16 @@
           "published": "2026-12-15 08:00 UTC"
         },
         {
-          "title": "Nila Infrastructures Share Price Target 2027, 2028 and 2030 - Univest",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUnpnYWVKZk5uR3BMdHZGN3VPSzh1RWJDSVhzdDAxZFREQkxSamtha3Z5WFE2UXFDVVhsTU9Yb2I3cG1xTDIyOFMxTkZEdnUwa2xqU2RyWFhhTk9aY0FrQTFFS2JWYUdOdVZqRHpDaDY0ejVLMW1MTEw3bGFPQzRDM1QtMHhjdw?oc=5",
-          "source": "Univest",
-          "published": "2026-11-23 08:00 UTC"
-        },
-        {
           "title": "Nila Infrastructures Secures Expanded Work Order from Ahmedabad Municipal Corporation for Gulbai Tekra Slum Rehabilitation Project - EquityBulls",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYTJZVHhqRjhEVU1SQUJYc2FOSDZuYWM0X2hvSlhqUXJBS2otdXVQSmIyZVJURzNFMzI5TzlCTEE3cEtjVXQzbjJjRXNIWDZLYjhZNjRfQndWU1FZUFAxMVhSdk1SSXJGVG5sbTZCRDdkR1VIS1FzR3k0azczM1E3NmFUcld1M3dPSUVXMjRnSThMdHk1d2NCbW5kUUd2TGV3emZJb1diLUQ3WHV3N1g4Z1dXd3hHSWU3ZU1qaw?oc=5",
           "source": "EquityBulls",
           "published": "2026-10-02 07:00 UTC"
+        },
+        {
+          "title": "Nila Infrastructures Share Price Target 2027, 2028 and 2030 - Univest",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUnpnYWVKZk5uR3BMdHZGN3VPSzh1RWJDSVhzdDAxZFREQkxSamtha3Z5WFE2UXFDVVhsTU9Yb2I3cG1xTDIyOFMxTkZEdnUwa2xqU2RyWFhhTk9aY0FrQTFFS2JWYUdOdVZqRHpDaDY0ejVLMW1MTEw3bGFPQzRDM1QtMHhjdw?oc=5",
+          "source": "Univest",
+          "published": "2026-11-23 08:00 UTC"
         },
         {
           "title": "Nila Infrastructures Share Price Target 2026 - Univest",
@@ -219,7 +219,7 @@
         "fifty_two_week_low": null,
         "fifty_two_week_high": null,
         "currency": "INR",
-        "fetched_at": "2026-12-20T15:50:13+00:00",
+        "fetched_at": "2026-12-21T19:57:09+00:00",
         "price_source": "Yahoo Finance quote metadata"
       },
       "price_history": [],
@@ -262,28 +262,28 @@
           "published": "2026-10-19 09:22 UTC"
         },
         {
-          "title": "Ashapuri Gold Ornament gets NSE listing approval for Oct 12 trading - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamg4NlVNdWpNT1ozWGNVV1NvY1M2bFYxMC1ESFZOZjdoa2lxQ2Q3RlhIU1dMM0VNZWxfMTc2SzcwU3R0S1k2XzRwUXA4dkVNX3h2dmFDVEw3eWFzUEZIeVR2MWMtaVNIVzFmM0VLeWpicWp1RjhHS0VHSW9EYkpfRHEtRWdxTHYzMWlNTWFhbGpCbWk0WnZlTkwzbWRpMFJydEt2UklnSmp4dy1VdnF0QW9NV0o?oc=5",
-          "source": "scanx.trade",
-          "published": "2026-10-08 07:00 UTC"
-        },
-        {
           "title": "AGOL Share Price Today - Ashapuri Gold Ornament Stock Analysis - Equitypandit",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TYkZfT3hvbU9fRnlva1ZtZVFmRm9qTW5ZR3RNUFRIdVlWZER3Q0ptajJRUnp4a2Q3SEczUkxRTzJQTi1iTEpXaC1JbGNnY1U0aFk0em5Xa3Y?oc=5",
           "source": "Equitypandit",
           "published": "2026-10-13 01:07 UTC"
         },
         {
-          "title": "Ashapuri Gold Share Price: NSE Trading Starts Oct 2026 - Multibagg AI",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaU9pb0lpT2FQSFJ4di00N2xCcTJiMzMzZlo2UWJXYWZmMDY3RmRnNkJReGMwR0tCRzI5M1VsTDRvS0duX09iSkp5dnhlZzlBVE1VMTdBSmp4VVNtM1JmZ3ZXaXBzNFZieTlwT1Vzb1lBcGRNRUpKelBmdFJaQW80Rm1fSmM5M0hQaGNrQkUzbFlQRFJ0MWkxVkZjTUJfSkVybDI3eDNR?oc=5",
-          "source": "Multibagg AI",
-          "published": "2026-10-09 07:00 UTC"
+          "title": "Ashapuri Gold Ornament gets NSE listing approval for Oct 12 trading - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamg4NlVNdWpNT1ozWGNVV1NvY1M2bFYxMC1ESFZOZjdoa2lxQ2Q3RlhIU1dMM0VNZWxfMTc2SzcwU3R0S1k2XzRwUXA4dkVNX3h2dmFDVEw3eWFzUEZIeVR2MWMtaVNIVzFmM0VLeWpicWp1RjhHS0VHSW9EYkpfRHEtRWdxTHYzMWlNTWFhbGpCbWk0WnZlTkwzbWRpMFJydEt2UklnSmp4dy1VdnF0QW9NV0o?oc=5",
+          "source": "scanx.trade",
+          "published": "2026-10-08 07:00 UTC"
         },
         {
           "title": "Top 39 Gold Stocks To Buy In India December 2026 - Samco",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15R2dHNW1LcXE5aVVZTUFnbVhGX0YtZDg1cXNoeER4S2UzTXk1c2ZPVmRLaWdzSUJKYlNhOWN1SFV6UUNIVlNCdm11T1NFRU9PVHJlYmVyUzdiTEVaYWVwT1F3TnpfR2ZGdGxZ?oc=5",
           "source": "Samco",
-          "published": "2026-12-18 06:51 UTC"
+          "published": "2026-12-21 06:51 UTC"
+        },
+        {
+          "title": "Ashapuri Gold Share Price: NSE Trading Starts Oct 2026 - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaU9pb0lpT2FQSFJ4di00N2xCcTJiMzMzZlo2UWJXYWZmMDY3RmRnNkJReGMwR0tCRzI5M1VsTDRvS0duX09iSkp5dnhlZzlBVE1VMTdBSmp4VVNtM1JmZ3ZXaXBzNFZieTlwT1Vzb1lBcGRNRUpKelBmdFJaQW80Rm1fSmM5M0hQaGNrQkUzbFlQRFJ0MWkxVkZjTUJfSkVybDI3eDNR?oc=5",
+          "source": "Multibagg AI",
+          "published": "2026-10-09 07:00 UTC"
         }
       ]
     },
@@ -300,9 +300,9 @@
         "price": 7.6,
         "previous_close": 7.7,
         "change_pct": -1.2987012987013102,
-        "market_cap": 2081169664.0,
-        "trailing_pe": 12.655737,
-        "price_to_book": 0.89063215,
+        "market_cap": 2027253376.0,
+        "trailing_pe": 11.75,
+        "price_to_book": 0.86755884,
         "return_on_equity": 0.07097,
         "debt_to_equity_pct": 76.617,
         "operating_cash_flow": 1089889024.0,
@@ -310,7 +310,7 @@
         "fifty_two_week_low": 6.41,
         "fifty_two_week_high": 8.77,
         "currency": "INR",
-        "fetched_at": "2026-12-20T15:50:14+00:00",
+        "fetched_at": "2026-12-21T19:57:10+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
