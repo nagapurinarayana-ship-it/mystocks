@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:57:11+00:00",
+  "generated_at": "2026-12-22T17:40:53+00:00",
   "market_data_status": "partial-refresh",
   "available_quote_count": 2,
   "watchlist_size": 3,
@@ -15,12 +15,12 @@
       "research_score": 7.0,
       "review_as_of": "2026-08-31",
       "market": {
-        "price": 6.67,
-        "previous_close": 6.58,
-        "change_pct": 1.3677811550151908,
-        "market_cap": 2674507776.0,
-        "trailing_pe": 9.053333,
-        "price_to_book": 1.2729658,
+        "price": 6.69,
+        "previous_close": 6.79,
+        "change_pct": -1.4727540500736325,
+        "market_cap": 2635118848.0,
+        "trailing_pe": 8.92,
+        "price_to_book": 1.2542182,
         "return_on_equity": 0.15527001,
         "debt_to_equity_pct": 7.1,
         "operating_cash_flow": -74961000.0,
@@ -28,13 +28,11 @@
         "fifty_two_week_low": 5.81,
         "fifty_two_week_high": 10.0,
         "currency": "INR",
-        "fetched_at": "2026-12-21T19:57:08+00:00",
+        "fetched_at": "2026-12-22T17:40:51+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
       "price_history": [
-        7.42,
-        7.37,
         7.29,
         7.22,
         7.14,
@@ -122,7 +120,9 @@
         6.67,
         6.63,
         6.58,
-        6.67
+        6.67,
+        6.79,
+        6.69
       ],
       "thesis": [
         "Established infrastructure/EPC business with a long operating history.",
@@ -165,12 +165,6 @@
       ],
       "news": [
         {
-          "title": "Nila Infrastructures (BSE:530377) - Stock Analysis - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU3JBOG1vTUhNZ0xza2RGOWJBWFFSNzhoNmp0dE1JS0tIVVFyS180QTMyVjRTXzZ2VmU2QTFDckJ0dmNmSnZlVEpDb0d4bjQwU1FoNzBPbHpVVWFqN0RMUXd2WXprN0h5eVdqZU9CVDJIWVVsbEtMN0dxclczeV9SVWotZlJpaW9WVWxNVA?oc=5",
-          "source": "Simply Wall St",
-          "published": "2026-12-15 08:00 UTC"
-        },
-        {
           "title": "Nila Infrastructures Secures Expanded Work Order from Ahmedabad Municipal Corporation for Gulbai Tekra Slum Rehabilitation Project - EquityBulls",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYTJZVHhqRjhEVU1SQUJYc2FOSDZuYWM0X2hvSlhqUXJBS2otdXVQSmIyZVJURzNFMzI5TzlCTEE3cEtjVXQzbjJjRXNIWDZLYjhZNjRfQndWU1FZUFAxMVhSdk1SSXJGVG5sbTZCRDdkR1VIS1FzR3k0azczM1E3NmFUcld1M3dPSUVXMjRnSThMdHk1d2NCbW5kUUd2TGV3emZJb1diLUQ3WHV3N1g4Z1dXd3hHSWU3ZU1qaw?oc=5",
           "source": "EquityBulls",
@@ -193,6 +187,12 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lMjlWRTJyUWhVa0Q5akVmRXAwZVFhbzg2Qkxncm9USWhwLUlJZVlKMlI0NHNyTzVWaUVlZFprdENDMUxEcmVnWmxILUNsQ01zVDFxTFVPa1dYUHVhdV9oS0RWTERISUp6dXQ1THZ0SXJvSFhBQmFEZGlIMm41VzQ?oc=5",
           "source": "Value Research",
           "published": "2022-03-25 09:18 UTC"
+        },
+        {
+          "title": "Nila Infrastructures (BSE:530377) - Stock Analysis - Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU3JBOG1vTUhNZ0xza2RGOWJBWFFSNzhoNmp0dE1JS0tIVVFyS180QTMyVjRTXzZ2VmU2QTFDckJ0dmNmSnZlVEpDb0d4bjQwU1FoNzBPbHpVVWFqN0RMUXd2WXprN0h5eVdqZU9CVDJIWVVsbEtMN0dxclczeV9SVWotZlJpaW9WVWxNVA?oc=5",
+          "source": "Simply Wall St",
+          "published": "2019-03-13 10:47 UTC"
         }
       ]
     },
@@ -219,7 +219,7 @@
         "fifty_two_week_low": null,
         "fifty_two_week_high": null,
         "currency": "INR",
-        "fetched_at": "2026-12-21T19:57:09+00:00",
+        "fetched_at": "2026-12-22T17:40:52+00:00",
         "price_source": "Yahoo Finance quote metadata"
       },
       "price_history": [],
@@ -274,16 +274,16 @@
           "published": "2026-10-08 07:00 UTC"
         },
         {
-          "title": "Top 39 Gold Stocks To Buy In India December 2026 - Samco",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15R2dHNW1LcXE5aVVZTUFnbVhGX0YtZDg1cXNoeER4S2UzTXk1c2ZPVmRLaWdzSUJKYlNhOWN1SFV6UUNIVlNCdm11T1NFRU9PVHJlYmVyUzdiTEVaYWVwT1F3TnpfR2ZGdGxZ?oc=5",
-          "source": "Samco",
-          "published": "2026-12-21 06:51 UTC"
-        },
-        {
           "title": "Ashapuri Gold Share Price: NSE Trading Starts Oct 2026 - Multibagg AI",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaU9pb0lpT2FQSFJ4di00N2xCcTJiMzMzZlo2UWJXYWZmMDY3RmRnNkJReGMwR0tCRzI5M1VsTDRvS0duX09iSkp5dnhlZzlBVE1VMTdBSmp4VVNtM1JmZ3ZXaXBzNFZieTlwT1Vzb1lBcGRNRUpKelBmdFJaQW80Rm1fSmM5M0hQaGNrQkUzbFlQRFJ0MWkxVkZjTUJfSkVybDI3eDNR?oc=5",
           "source": "Multibagg AI",
           "published": "2026-10-09 07:00 UTC"
+        },
+        {
+          "title": "Top 39 Gold Stocks To Buy In India December 2026 - Samco",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15R2dHNW1LcXE5aVVZTUFnbVhGX0YtZDg1cXNoeER4S2UzTXk1c2ZPVmRLaWdzSUJKYlNhOWN1SFV6UUNIVlNCdm11T1NFRU9PVHJlYmVyUzdiTEVaYWVwT1F3TnpfR2ZGdGxZ?oc=5",
+          "source": "Samco",
+          "published": "2026-12-21 06:51 UTC"
         }
       ]
     },
@@ -297,12 +297,12 @@
       "research_score": 6.2,
       "review_as_of": "2026-08-31",
       "market": {
-        "price": 7.6,
-        "previous_close": 7.7,
-        "change_pct": -1.2987012987013102,
-        "market_cap": 2027253376.0,
-        "trailing_pe": 11.75,
-        "price_to_book": 0.86755884,
+        "price": 7.26,
+        "previous_close": 7.52,
+        "change_pct": -3.4574468085106336,
+        "market_cap": 1957162240.0,
+        "trailing_pe": 11.343751,
+        "price_to_book": 0.83756346,
         "return_on_equity": 0.07097,
         "debt_to_equity_pct": 76.617,
         "operating_cash_flow": 1089889024.0,
@@ -310,7 +310,7 @@
         "fifty_two_week_low": 6.41,
         "fifty_two_week_high": 8.77,
         "currency": "INR",
-        "fetched_at": "2026-12-21T19:57:10+00:00",
+        "fetched_at": "2026-12-22T17:40:53+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
@@ -398,7 +398,9 @@
         8.21,
         8.08,
         7.7,
-        7.6
+        7.6,
+        7.52,
+        7.26
       ],
       "thesis": [
         "Infrastructure business with renewable/solar exposure.",
