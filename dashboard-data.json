@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:40:53+00:00",
+  "generated_at": "2026-12-23T17:34:33+00:00",
   "market_data_status": "partial-refresh",
   "available_quote_count": 2,
   "watchlist_size": 3,
@@ -15,12 +15,12 @@
       "research_score": 7.0,
       "review_as_of": "2026-08-31",
       "market": {
-        "price": 6.69,
-        "previous_close": 6.79,
-        "change_pct": -1.4727540500736325,
-        "market_cap": 2635118848.0,
-        "trailing_pe": 8.92,
-        "price_to_book": 1.2542182,
+        "price": 6.63,
+        "previous_close": 6.69,
+        "change_pct": -0.8968609865470878,
+        "market_cap": 2611485440.0,
+        "trailing_pe": 8.84,
+        "price_to_book": 1.2429696,
         "return_on_equity": 0.15527001,
         "debt_to_equity_pct": 7.1,
         "operating_cash_flow": -74961000.0,
@@ -28,12 +28,11 @@
         "fifty_two_week_low": 5.81,
         "fifty_two_week_high": 10.0,
         "currency": "INR",
-        "fetched_at": "2026-12-22T17:40:51+00:00",
+        "fetched_at": "2026-12-23T17:34:32+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
       "price_history": [
-        7.29,
         7.22,
         7.14,
         7.02,
@@ -122,7 +121,8 @@
         6.58,
         6.67,
         6.79,
-        6.69
+        6.69,
+        6.63
       ],
       "thesis": [
         "Established infrastructure/EPC business with a long operating history.",
@@ -171,12 +171,6 @@
           "published": "2026-10-02 07:00 UTC"
         },
         {
-          "title": "Nila Infrastructures Share Price Target 2027, 2028 and 2030 - Univest",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUnpnYWVKZk5uR3BMdHZGN3VPSzh1RWJDSVhzdDAxZFREQkxSamtha3Z5WFE2UXFDVVhsTU9Yb2I3cG1xTDIyOFMxTkZEdnUwa2xqU2RyWFhhTk9aY0FrQTFFS2JWYUdOdVZqRHpDaDY0ejVLMW1MTEw3bGFPQzRDM1QtMHhjdw?oc=5",
-          "source": "Univest",
-          "published": "2026-11-23 08:00 UTC"
-        },
-        {
           "title": "Nila Infrastructures Share Price Target 2026 - Univest",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40djRDM2RSRTU5cllOM3JhSHpOMlZ6WkFuaXptcHhqbW1Rdjl6U0VRdmEzcG1lR1RiVzRMQ2g0NEtib0l6V1FOSE5uS1l5Mzc1SnRGS0hjVnpxMEZvY1Z6Y2ZrV1h4a1VFMjlieldKbDZIYk96TXNoLQ?oc=5",
           "source": "Univest",
@@ -193,6 +187,12 @@
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU3JBOG1vTUhNZ0xza2RGOWJBWFFSNzhoNmp0dE1JS0tIVVFyS180QTMyVjRTXzZ2VmU2QTFDckJ0dmNmSnZlVEpDb0d4bjQwU1FoNzBPbHpVVWFqN0RMUXd2WXprN0h5eVdqZU9CVDJIWVVsbEtMN0dxclczeV9SVWotZlJpaW9WVWxNVA?oc=5",
           "source": "Simply Wall St",
           "published": "2019-03-13 10:47 UTC"
+        },
+        {
+          "title": "NILAINFRA Stock Price and Chart — NSE:NILAINFRA - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fZElJWlplWmp0dGhmMDFaZFc5eFBMdEQ2YUEzMEtuT1hXb0tLMHhpXzFNT2NXaWo3aUlUdXMxSF9xdC1aa0FXWEVzaGo5cUxEUjdOT3dGYlVpdU5XX0dr?oc=5",
+          "source": "TradingView",
+          "published": "2017-07-21 08:50 UTC"
         }
       ]
     },
@@ -219,7 +219,7 @@
         "fifty_two_week_low": null,
         "fifty_two_week_high": null,
         "currency": "INR",
-        "fetched_at": "2026-12-22T17:40:52+00:00",
+        "fetched_at": "2026-12-23T17:34:33+00:00",
         "price_source": "Yahoo Finance quote metadata"
       },
       "price_history": [],
@@ -280,10 +280,10 @@
           "published": "2026-10-09 07:00 UTC"
         },
         {
-          "title": "Top 39 Gold Stocks To Buy In India December 2026 - Samco",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15R2dHNW1LcXE5aVVZTUFnbVhGX0YtZDg1cXNoeER4S2UzTXk1c2ZPVmRLaWdzSUJKYlNhOWN1SFV6UUNIVlNCdm11T1NFRU9PVHJlYmVyUzdiTEVaYWVwT1F3TnpfR2ZGdGxZ?oc=5",
-          "source": "Samco",
-          "published": "2026-12-21 06:51 UTC"
+          "title": "Ashapuri Gold Ornament Ltd. Share Price Today - Ashapuri Gold Ornament Ltd. Stock Price Live NSE/BSE - CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUFc1VWdEMFc2N0xzU1VUUHpKeDZPQlVyNDBpeTMxcjBrSDNhV3ZwZkJOSEtldG8zME1mTEZZX01mSXVTTzZkNnNoOFZVQ0hxaUZCOFJzR1hoUzJsSmxyQWRkc1JNUV9GT2J4MnV2VlRSY2lhVVpGSUx3MWtVX0FneF9lV19lN2hMSVFaa29B?oc=5",
+          "source": "CNBC TV18",
+          "published": "2026-01-18 12:32 UTC"
         }
       ]
     },
@@ -297,12 +297,12 @@
       "research_score": 6.2,
       "review_as_of": "2026-08-31",
       "market": {
-        "price": 7.26,
-        "previous_close": 7.52,
-        "change_pct": -3.4574468085106336,
-        "market_cap": 1957162240.0,
-        "trailing_pe": 11.343751,
-        "price_to_book": 0.83756346,
+        "price": 7.34,
+        "previous_close": 7.26,
+        "change_pct": 1.1019283746556585,
+        "market_cap": 1978728704.0,
+        "trailing_pe": 12.032787,
+        "price_to_book": 0.8467928,
         "return_on_equity": 0.07097,
         "debt_to_equity_pct": 76.617,
         "operating_cash_flow": 1089889024.0,
@@ -310,7 +310,7 @@
         "fifty_two_week_low": 6.41,
         "fifty_two_week_high": 8.77,
         "currency": "INR",
-        "fetched_at": "2026-12-22T17:40:53+00:00",
+        "fetched_at": "2026-12-23T17:34:33+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
@@ -400,7 +400,8 @@
         7.7,
         7.6,
         7.52,
-        7.26
+        7.26,
+        7.34
       ],
       "thesis": [
         "Infrastructure business with renewable/solar exposure.",
@@ -435,10 +436,10 @@
       "live_flags": [],
       "news": [
         {
-          "title": "Madhav Infra starts e-voting for ₹34 crore preferential allotment - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeFNPRWZnRW5CYm5nbnNNc1NJbkQ3WDdMMGJSZ2pyRXhWbXRtZ2ExcXh0eE1tY3JCbTRqN2w0RlRsVm96bmNyYmxvNzg1Ukx5TkIzOHN4V1J3ZExuZmszdnM0X3dLSnJnNXAtOEIwcXlDRF92TjhYQW43NVl6Uk5DbzNpbXdhTWxLdXlLS1NOR1Aza3JxXzNBamRfeVMxaHBCS1Vod0VJOEJ2Y3NSSndHZlZ4LTNEZEZrUnRoZg?oc=5",
+          "title": "Madhav Infra Projects standalone PAT falls 35% YoY in Q1FY26 - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNEpqcGVTNXB1aXdINWIwb19qU3lTMFc3c2lMNjBMVnZQenc3UEFVdC02Mkhzcnh3OWI3OXMwdE5LTXdZR1YyRG40blBqUjQxMmE3V1dMM0V3d01FTkJjZThTeW8wdTdSb2o3clk2MHpzblpNT0ZoeUhrUnFiSUF5dVdrNUlMRXVZZ0IwOE55UmVndG1HbzhhZXBNVDdOZ2Y2U1BMLWtlc2ZWV25zOVFrZTB5bGtXNDV5ci1MNDJ0eC1henJFTVRxOWZTbk0?oc=5",
           "source": "scanx.trade",
-          "published": "2026-12-18 00:40 UTC"
+          "published": "2026-12-22 01:05 UTC"
         },
         {
           "title": "Madhav Infra Projects Limited trust stake rises to 53.03% - Multibagg AI",
@@ -453,10 +454,10 @@
           "published": "2026-12-16 18:59 UTC"
         },
         {
-          "title": "Madhav Infra Projects Reports 22.848% Promoter Share Transfer - Multibagg AI",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbTBVUGRMYWRNU3RxLWhDdHFWMmQybnlCcFdGdzQzaW1YU0RTYWJsYVVTSk5zSHAtbTZkSGVuUlQ2T0lZeVBGdGRTQmEwYVEzOVhfa2lYTVozTW1DaGRxSHFEazFMaVJtN1dyYW1FMGhzYzJnMHZONVA5dVFlcHFPUkZQUU9DWUpEMmM4?oc=5",
-          "source": "Multibagg AI",
-          "published": "2026-12-18 06:49 UTC"
+          "title": "Madhav Infra starts e-voting for ₹34 crore preferential allotment - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeFNPRWZnRW5CYm5nbnNNc1NJbkQ3WDdMMGJSZ2pyRXhWbXRtZ2ExcXh0eE1tY3JCbTRqN2w0RlRsVm96bmNyYmxvNzg1Ukx5TkIzOHN4V1J3ZExuZmszdnM0X3dLSnJnNXAtOEIwcXlDRF92TjhYQW43NVl6Uk5DbzNpbXdhTWxLdXlLS1NOR1Aza3JxXzNBamRfeVMxaHBCS1Vod0VJOEJ2Y3NSSndHZlZ4LTNEZEZrUnRoZg?oc=5",
+          "source": "scanx.trade",
+          "published": "2026-12-18 00:40 UTC"
         },
         {
           "title": "MADHAVIPL Stock Price and Chart — NSE:MADHAVIPL - TradingView",
