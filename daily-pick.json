@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T14:52:00+05:30",
-  "for_date": "2026-12-23",
+  "generated_at": "2026-12-23T14:28:31+05:30",
+  "for_date": "2026-12-24",
   "market": "NSE India",
   "strategy": "Daily-candle momentum/trend setup; intended holding window up to 3 sessions",
   "target_pct": 0.02,
@@ -10,9 +10,9 @@
   "market_regime": {
     "available": true,
     "positive": false,
-    "close": 25428.95,
-    "sma20": 25785.62,
-    "sma50": 24627.15,
+    "close": 25508.1,
+    "sma20": 25789.58,
+    "sma50": 24628.73,
     "label": "Cautious"
   },
   "disclaimer": "Research signal only, not a guaranteed return. Skip the trade when opening conditions invalidate the setup.",
