@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:34:33+00:00",
+  "generated_at": "2026-12-24T17:26:51+00:00",
   "market_data_status": "partial-refresh",
   "available_quote_count": 2,
   "watchlist_size": 3,
@@ -15,25 +15,24 @@
       "research_score": 7.0,
       "review_as_of": "2026-08-31",
       "market": {
-        "price": 6.63,
-        "previous_close": 6.69,
-        "change_pct": -0.8968609865470878,
-        "market_cap": 2611485440.0,
-        "trailing_pe": 8.84,
-        "price_to_book": 1.2429696,
+        "price": 6.6,
+        "previous_close": 6.63,
+        "change_pct": -0.4524886877828038,
+        "market_cap": 2599668736.0,
+        "trailing_pe": 8.8,
+        "price_to_book": 1.2373453,
         "return_on_equity": 0.15527001,
         "debt_to_equity_pct": 7.1,
         "operating_cash_flow": -74961000.0,
         "free_cash_flow": -144150368.0,
         "fifty_two_week_low": 5.81,
-        "fifty_two_week_high": 10.0,
+        "fifty_two_week_high": 9.94,
         "currency": "INR",
-        "fetched_at": "2026-12-23T17:34:32+00:00",
+        "fetched_at": "2026-12-24T17:26:50+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
       "price_history": [
-        7.22,
         7.14,
         7.02,
         7.02,
@@ -122,7 +121,8 @@
         6.67,
         6.79,
         6.69,
-        6.63
+        6.63,
+        6.6
       ],
       "thesis": [
         "Established infrastructure/EPC business with a long operating history.",
@@ -165,12 +165,6 @@
       ],
       "news": [
         {
-          "title": "Nila Infrastructures Secures Expanded Work Order from Ahmedabad Municipal Corporation for Gulbai Tekra Slum Rehabilitation Project - EquityBulls",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYTJZVHhqRjhEVU1SQUJYc2FOSDZuYWM0X2hvSlhqUXJBS2otdXVQSmIyZVJURzNFMzI5TzlCTEE3cEtjVXQzbjJjRXNIWDZLYjhZNjRfQndWU1FZUFAxMVhSdk1SSXJGVG5sbTZCRDdkR1VIS1FzR3k0azczM1E3NmFUcld1M3dPSUVXMjRnSThMdHk1d2NCbW5kUUd2TGV3emZJb1diLUQ3WHV3N1g4Z1dXd3hHSWU3ZU1qaw?oc=5",
-          "source": "EquityBulls",
-          "published": "2026-10-02 07:00 UTC"
-        },
-        {
           "title": "Nila Infrastructures Share Price Target 2026 - Univest",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40djRDM2RSRTU5cllOM3JhSHpOMlZ6WkFuaXptcHhqbW1Rdjl6U0VRdmEzcG1lR1RiVzRMQ2g0NEtib0l6V1FOSE5uS1l5Mzc1SnRGS0hjVnpxMEZvY1Z6Y2ZrV1h4a1VFMjlieldKbDZIYk96TXNoLQ?oc=5",
           "source": "Univest",
@@ -189,10 +183,16 @@
           "published": "2019-03-13 10:47 UTC"
         },
         {
-          "title": "NILAINFRA Stock Price and Chart — NSE:NILAINFRA - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fZElJWlplWmp0dGhmMDFaZFc5eFBMdEQ2YUEzMEtuT1hXb0tLMHhpXzFNT2NXaWo3aUlUdXMxSF9xdC1aa0FXWEVzaGo5cUxEUjdOT3dGYlVpdU5XX0dr?oc=5",
-          "source": "TradingView",
-          "published": "2017-07-21 08:50 UTC"
+          "title": "Nila Infrastructures Jumps 9.18% on ₹105 Cr Slum Redevelopment Deal - HDFC Sky",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcjJXcjFKdnEzMEQyNEd5RklBaDhpeEVoQW9oYy1Gb185TW00alVsNDNOTWg2bkQ4MW5rcWRrMDNjZTFzX0I1aXQ0cGxvVW9FWGxoYTloZnpmQXBEc0NRcldhZmtKVzU5Z2E2OUdQSFVoZUVRb0ZEdHpicWZIbFRDRzRMOG9aTG5vWTNFVllUY2lLeDAxUkYwTkFVMVAzVzFSSWc?oc=5",
+          "source": "HDFC Sky",
+          "published": "2025-10-08 07:00 UTC"
+        },
+        {
+          "title": "Nila Infrastructures NILAINFRA Q2 FY27 Financial Results - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOFZwZ0FaLTNrUjAta25KdHd0NVRNaTRHdUdWNHU0U29KT0l4WXI1NHBMMHhTRWk5elhfTnl3a194S20zaER0RGpjajd1WkVsVzRQOFFqdVdvb2tQcHh1OGEta2R1UjR3NHdwRzQ2UVRGdUtqb2FCN2xPNThXRWUtSHpaOGpXbDhqODEyOTJjRWFJbkFtQWRCRG1RRGhXa3d2MXRPbi1CaGgwMmlyRlVoa3JUZm85Nk93bUc2V2V5MmY?oc=5",
+          "source": "Kalkine India",
+          "published": "2026-10-31 07:00 UTC"
         }
       ]
     },
@@ -219,7 +219,7 @@
         "fifty_two_week_low": null,
         "fifty_two_week_high": null,
         "currency": "INR",
-        "fetched_at": "2026-12-23T17:34:33+00:00",
+        "fetched_at": "2026-12-24T17:26:50+00:00",
         "price_source": "Yahoo Finance quote metadata"
       },
       "price_history": [],
@@ -297,12 +297,12 @@
       "research_score": 6.2,
       "review_as_of": "2026-08-31",
       "market": {
-        "price": 7.34,
-        "previous_close": 7.26,
-        "change_pct": 1.1019283746556585,
-        "market_cap": 1978728704.0,
-        "trailing_pe": 12.032787,
-        "price_to_book": 0.8467928,
+        "price": 6.94,
+        "previous_close": 7.34,
+        "change_pct": -5.449591280653943,
+        "market_cap": 1870896128.0,
+        "trailing_pe": 11.377049,
+        "price_to_book": 0.80064607,
         "return_on_equity": 0.07097,
         "debt_to_equity_pct": 76.617,
         "operating_cash_flow": 1089889024.0,
@@ -310,7 +310,7 @@
         "fifty_two_week_low": 6.41,
         "fifty_two_week_high": 8.77,
         "currency": "INR",
-        "fetched_at": "2026-12-23T17:34:33+00:00",
+        "fetched_at": "2026-12-24T17:26:51+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
@@ -401,7 +401,8 @@
         7.6,
         7.52,
         7.26,
-        7.34
+        7.34,
+        6.94
       ],
       "thesis": [
         "Infrastructure business with renewable/solar exposure.",
@@ -448,12 +449,6 @@
           "published": "2026-12-18 06:50 UTC"
         },
         {
-          "title": "Compare with ITD CEMENTATION INDIA - Equitymaster",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU0w4MVJDOVYzNWFoQ1R0c0wtRkw5dUk5NnpYandDbFZJN3VhNVViTjBQUVFPdnowWm9pQlpzYmV3Q2lwdllUMTVCSHc2N3ZDRWZ4TDVtQVdkWWdIUWNxY0QxVFNabVgycG9raFJOV0R0SnZwN1dqcllSNlhlVl8wWThGMWVFdmxjRzN6b2F6dHYzT0xqdTYzcXZEQXkwQnJhdUlYNndISVBtTXVkUlkzLVlxdw?oc=5",
-          "source": "Equitymaster",
-          "published": "2026-12-16 18:59 UTC"
-        },
-        {
           "title": "Madhav Infra starts e-voting for ₹34 crore preferential allotment - scanx.trade",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeFNPRWZnRW5CYm5nbnNNc1NJbkQ3WDdMMGJSZ2pyRXhWbXRtZ2ExcXh0eE1tY3JCbTRqN2w0RlRsVm96bmNyYmxvNzg1Ukx5TkIzOHN4V1J3ZExuZmszdnM0X3dLSnJnNXAtOEIwcXlDRF92TjhYQW43NVl6Uk5DbzNpbXdhTWxLdXlLS1NOR1Aza3JxXzNBamRfeVMxaHBCS1Vod0VJOEJ2Y3NSSndHZlZ4LTNEZEZrUnRoZg?oc=5",
           "source": "scanx.trade",
@@ -464,6 +459,12 @@
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQeUdXMnJ3dUxtNFhxc0FDWEZrRTV1eXVzajZMTmFKMzIzOFdMRnp4TV9pQkZDd1dkSGs5dy1TTmFfbWRDSEc0ODhvb1FweWdyT1NrRE92cjhuZTc0S1Rn?oc=5",
           "source": "TradingView",
           "published": "2026-04-20 05:28 UTC"
+        },
+        {
+          "title": "Madhav Infra Projects Reports 22.848% Promoter Share Transfer - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbTBVUGRMYWRNU3RxLWhDdHFWMmQybnlCcFdGdzQzaW1YU0RTYWJsYVVTSk5zSHAtbTZkSGVuUlQ2T0lZeVBGdGRTQmEwYVEzOVhfa2lYTVozTW1DaGRxSHFEazFMaVJtN1dyYW1FMGhzYzJnMHZONVA5dVFlcHFPUkZQUU9DWUpEMmM4?oc=5",
+          "source": "Multibagg AI",
+          "published": "2026-12-18 06:49 UTC"
         }
       ]
     }
