@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:23:37+00:00",
+  "generated_at": "2026-12-26T16:39:28+00:00",
   "market_data_status": "partial-refresh",
   "available_quote_count": 2,
   "watchlist_size": 3,
@@ -28,7 +28,7 @@
         "fifty_two_week_low": 5.81,
         "fifty_two_week_high": 9.94,
         "currency": "INR",
-        "fetched_at": "2026-12-25T17:23:36+00:00",
+        "fetched_at": "2026-12-26T16:39:25+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
@@ -219,7 +219,7 @@
         "fifty_two_week_low": null,
         "fifty_two_week_high": null,
         "currency": "INR",
-        "fetched_at": "2026-12-25T17:23:36+00:00",
+        "fetched_at": "2026-12-26T16:39:26+00:00",
         "price_source": "Yahoo Finance quote metadata"
       },
       "price_history": [],
@@ -274,16 +274,16 @@
           "published": "2026-10-08 07:00 UTC"
         },
         {
-          "title": "Top 39 Gold Stocks To Buy In India December 2026 - Samco",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15R2dHNW1LcXE5aVVZTUFnbVhGX0YtZDg1cXNoeER4S2UzTXk1c2ZPVmRLaWdzSUJKYlNhOWN1SFV6UUNIVlNCdm11T1NFRU9PVHJlYmVyUzdiTEVaYWVwT1F3TnpfR2ZGdGxZ?oc=5",
-          "source": "Samco",
-          "published": "2026-12-25 06:51 UTC"
-        },
-        {
           "title": "Ashapuri Gold Share Price: NSE Trading Starts Oct 2026 - Multibagg AI",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaU9pb0lpT2FQSFJ4di00N2xCcTJiMzMzZlo2UWJXYWZmMDY3RmRnNkJReGMwR0tCRzI5M1VsTDRvS0duX09iSkp5dnhlZzlBVE1VMTdBSmp4VVNtM1JmZ3ZXaXBzNFZieTlwT1Vzb1lBcGRNRUpKelBmdFJaQW80Rm1fSmM5M0hQaGNrQkUzbFlQRFJ0MWkxVkZjTUJfSkVybDI3eDNR?oc=5",
           "source": "Multibagg AI",
           "published": "2026-10-09 07:00 UTC"
+        },
+        {
+          "title": "Top 39 Gold Stocks To Buy In India December 2026 - Samco",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15R2dHNW1LcXE5aVVZTUFnbVhGX0YtZDg1cXNoeER4S2UzTXk1c2ZPVmRLaWdzSUJKYlNhOWN1SFV6UUNIVlNCdm11T1NFRU9PVHJlYmVyUzdiTEVaYWVwT1F3TnpfR2ZGdGxZ?oc=5",
+          "source": "Samco",
+          "published": "2026-12-25 06:51 UTC"
         }
       ]
     },
@@ -310,7 +310,7 @@
         "fifty_two_week_low": 6.41,
         "fifty_two_week_high": 8.77,
         "currency": "INR",
-        "fetched_at": "2026-12-25T17:23:37+00:00",
+        "fetched_at": "2026-12-26T16:39:27+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
@@ -437,16 +437,16 @@
       "live_flags": [],
       "news": [
         {
-          "title": "Compare with - Equitymaster",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbEpwREZTUFZ3RTA4S0tIMzRyeTAwVnBmUk05aFhFT2F3VVhYZm9rNm9xX3BpSWFTRHVWcG9rRUxydmo5WDBiTHVEbDNjX3lwUUVBcGVIQV9xYTlvc0tCODNjZ0FiXzdiYlJnOURuYklaeVYzYTFuTUhFVXB0dG9TLW8tdGd1YjB4alpRTU40YUpwRngzcGtzQl84ajdxWHd6eVlnSm5yUDVYdmd4?oc=5",
-          "source": "Equitymaster",
-          "published": "2026-12-23 22:29 UTC"
-        },
-        {
           "title": "Madhav Infra Projects standalone PAT falls 35% YoY in Q1FY26 - scanx.trade",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNEpqcGVTNXB1aXdINWIwb19qU3lTMFc3c2lMNjBMVnZQenc3UEFVdC02Mkhzcnh3OWI3OXMwdE5LTXdZR1YyRG40blBqUjQxMmE3V1dMM0V3d01FTkJjZThTeW8wdTdSb2o3clk2MHpzblpNT0ZoeUhrUnFiSUF5dVdrNUlMRXVZZ0IwOE55UmVndG1HbzhhZXBNVDdOZ2Y2U1BMLWtlc2ZWV25zOVFrZTB5bGtXNDV5ci1MNDJ0eC1henJFTVRxOWZTbk0?oc=5",
           "source": "scanx.trade",
-          "published": "2026-12-22 01:05 UTC"
+          "published": "2026-12-25 01:00 UTC"
+        },
+        {
+          "title": "Compare with - Equitymaster",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSkJ3eDRBY0JHZEhCeHRnaUhFUXFYWEJzVjdUQzVrc2RCZ05JRGlrcWp2UnI3VEZsWmFwaTR3SDV5aWd3ODBVVkdOTF9PRFFHN1ZLUUstTmRsRjNKSDNPaDhkLWx3MTBCVG56ZGJzZjZhUEM3SjlGNnJqTVlMQjRia3pMMW9ydTdBaF92RUQ5c2ltVThxelpsUnpCQUluVUFfTDJ0aUtEcUtBUQ?oc=5",
+          "source": "Equitymaster",
+          "published": "2026-12-25 07:17 UTC"
         },
         {
           "title": "Madhav Infra Projects Limited trust stake rises to 53.03% - Multibagg AI",
@@ -461,10 +461,10 @@
           "published": "2026-08-30 14:50 UTC"
         },
         {
-          "title": "MADHAVIPL Stock Price and Chart — NSE:MADHAVIPL - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQeUdXMnJ3dUxtNFhxc0FDWEZrRTV1eXVzajZMTmFKMzIzOFdMRnp4TV9pQkZDd1dkSGs5dy1TTmFfbWRDSEc0ODhvb1FweWdyT1NrRE92cjhuZTc0S1Rn?oc=5",
-          "source": "TradingView",
-          "published": "2026-04-20 05:28 UTC"
+          "title": "Compare with - Equitymaster",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbEpwREZTUFZ3RTA4S0tIMzRyeTAwVnBmUk05aFhFT2F3VVhYZm9rNm9xX3BpSWFTRHVWcG9rRUxydmo5WDBiTHVEbDNjX3lwUUVBcGVIQV9xYTlvc0tCODNjZ0FiXzdiYlJnOURuYklaeVYzYTFuTUhFVXB0dG9TLW8tdGd1YjB4alpRTU40YUpwRngzcGtzQl84ajdxWHd6eVlnSm5yUDVYdmd4?oc=5",
+          "source": "Equitymaster",
+          "published": "2026-12-23 22:29 UTC"
         }
       ]
     }
