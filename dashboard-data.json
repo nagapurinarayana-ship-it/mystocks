@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:17:15+00:00",
+  "generated_at": "2026-12-30T18:01:40+00:00",
   "market_data_status": "partial-refresh",
   "available_quote_count": 2,
   "watchlist_size": 3,
@@ -15,12 +15,12 @@
       "research_score": 7.0,
       "review_as_of": "2026-08-31",
       "market": {
-        "price": 6.17,
-        "previous_close": 6.46,
-        "change_pct": -4.489164086687303,
-        "market_cap": 2430296576.0,
-        "trailing_pe": 8.226666,
-        "price_to_book": 1.1567304,
+        "price": 6.07,
+        "previous_close": 6.17,
+        "change_pct": -1.620745542949753,
+        "market_cap": 2390907648.0,
+        "trailing_pe": 8.093333,
+        "price_to_book": 1.1379827,
         "return_on_equity": 0.15527001,
         "debt_to_equity_pct": 7.1,
         "operating_cash_flow": -74961000.0,
@@ -28,12 +28,11 @@
         "fifty_two_week_low": 5.81,
         "fifty_two_week_high": 9.87,
         "currency": "INR",
-        "fetched_at": "2026-12-29T18:17:11+00:00",
+        "fetched_at": "2026-12-30T18:01:38+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
       "price_history": [
-        7.02,
         6.96,
         6.96,
         6.98,
@@ -122,7 +121,8 @@
         6.63,
         6.6,
         6.46,
-        6.17
+        6.17,
+        6.07
       ],
       "thesis": [
         "Established infrastructure/EPC business with a long operating history.",
@@ -163,38 +163,7 @@
         "Live feed shows negative operating cash flow; verify the latest annual cash-flow statement.",
         "Live feed shows negative free cash flow; check whether this is temporary working-capital/capex usage."
       ],
-      "news": [
-        {
-          "title": "Nila Infrastructures Reports FY26 Audited Results; Profit Rises to ₹2,699.11 Lakh - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVTBfY3Fld1lheTF5dm5UN1dWVmJ3QWVrNDV5VlFyUW0ybnE0ZnpudG9oT0owNmNtZ0xkZlVPQklGS3AzSVNXXzlQSUVuTFJIZHpTMWlMQ2w4UlNlUEljNVlpcXcwU05kM2loM0ZhS0JQQXRSTjJDbmRQZG5CTDVjQVhaSkRFd0N2TTBzYzlHenJYTWRZUTFxX2pEX2ZmNVVfRGRDQ3NqYllBMFVZSmc2WWdKU3gwOWdwTjRpT09OQk1xeTNHbk5HN2QzRU5OUU5WMkZzLVRKRGFienBsMGlfc003ODhQRGpoNnozeQ?oc=5",
-          "source": "scanx.trade",
-          "published": "2026-05-04 07:00 UTC"
-        },
-        {
-          "title": "Nila Infrastructures Share Price Target 2026 - Univest",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40djRDM2RSRTU5cllOM3JhSHpOMlZ6WkFuaXptcHhqbW1Rdjl6U0VRdmEzcG1lR1RiVzRMQ2g0NEtib0l6V1FOSE5uS1l5Mzc1SnRGS0hjVnpxMEZvY1Z6Y2ZrV1h4a1VFMjlieldKbDZIYk96TXNoLQ?oc=5",
-          "source": "Univest",
-          "published": "2026-11-23 08:00 UTC"
-        },
-        {
-          "title": "Nila Infrastructures Ltd. Share Price Today | Nila Infras Live NSE/BSE - Value Research",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lMjlWRTJyUWhVa0Q5akVmRXAwZVFhbzg2Qkxncm9USWhwLUlJZVlKMlI0NHNyTzVWaUVlZFprdENDMUxEcmVnWmxILUNsQ01zVDFxTFVPa1dYUHVhdV9oS0RWTERISUp6dXQ1THZ0SXJvSFhBQmFEZGlIMm41VzQ?oc=5",
-          "source": "Value Research",
-          "published": "2022-03-25 09:18 UTC"
-        },
-        {
-          "title": "Nila Infrastructures (NSEI:NILAINFRA) - Stock Analysis - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGJQeUNnNElZdUtaTjlmN2dyZzJtTFAxV29Fc1NHWHpNTWdVMWhORlA0cV93VmwyWlJxdnJvRHNMRGRaZzlxblU5UlRSR29hdXJjNmJSSDV3OUFnQVcwWEt3dUx3czBldTY2bEYxNUZyNm9kSVhqRzFLMHVhdUF5VG0zd2piTjg3bms2cVM4VzU?oc=5",
-          "source": "Simply Wall St",
-          "published": "2019-10-23 07:29 UTC"
-        },
-        {
-          "title": "Nila Infrastructures NILAINFRA Q2 FY27 Financial Results - Kalkine India",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOFZwZ0FaLTNrUjAta25KdHd0NVRNaTRHdUdWNHU0U29KT0l4WXI1NHBMMHhTRWk5elhfTnl3a194S20zaER0RGpjajd1WkVsVzRQOFFqdVdvb2tQcHh1OGEta2R1UjR3NHdwRzQ2UVRGdUtqb2FCN2xPNThXRWUtSHpaOGpXbDhqODEyOTJjRWFJbkFtQWRCRG1RRGhXa3d2MXRPbi1CaGgwMmlyRlVoa3JUZm85Nk93bUc2V2V5MmY?oc=5",
-          "source": "Kalkine India",
-          "published": "2026-10-31 07:00 UTC"
-        }
-      ]
+      "news": []
     },
     {
       "key": "ashapuri",
@@ -219,7 +188,7 @@
         "fifty_two_week_low": null,
         "fifty_two_week_high": null,
         "currency": "INR",
-        "fetched_at": "2026-12-29T18:17:13+00:00",
+        "fetched_at": "2026-12-30T18:01:39+00:00",
         "price_source": "Yahoo Finance quote metadata"
       },
       "price_history": [],
@@ -256,6 +225,12 @@
       "live_flags": [],
       "news": [
         {
+          "title": "Ashapuri Gold Ornament Ltd. - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSUd3MjlOQmQzSEZNVGk3ai1rcm1xcHlxNDhVMUgzXzB5TnBBbURuV0dJMkdkUDRDOG1BbHowTEVEOE1WM1VVVHZ3Vm5EYkRNRjZDQmRmWWlwdFRVcDY5S21HcFZuUzNoQWhpNGVuWTVSNG95SFRhaVJNRE4wVkZJVGtKM2V5SDdqcml6a0V6Z0JkYWR6NDk4?oc=5",
+          "source": "Moneycontrol.com",
+          "published": "2026-12-30 05:03 UTC"
+        },
+        {
           "title": "Ashapuri Gold Ornament Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWWdnY19hNEJvRkVMRmFfOGEybFY5dVF2cUpwWjBBUEh0NWNTWnQ0d01kQVptZkllTmNPNzAyalBCOWN4Sy1VMXUwV1lBOC1KUWJHSTYxZ1c4aEdpX1NZdmJES1c1d0NiakZIdzhyeUtENjg3T3AyTTZSc2pyOU5oMUpvRQ?oc=5",
           "source": "NDTV Profit",
@@ -278,12 +253,6 @@
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTX3dCSml1dEl4M2YyXzhnZzlaUFh0TGlDLU15aW9rU21FaU5rRTJLZ0hLXzVTZDQtMDlySXZfMEd5QjdjVTA3Vzdxc3RObmRPRUdCYnpXc2phcU5LcGZuc0F0ZHhNdUt3SXdjbXI4ZWdxSVJlOHdoamZB?oc=5",
           "source": "Univest",
           "published": "2026-10-27 07:00 UTC"
-        },
-        {
-          "title": "Ashapuri Gold Ornament Ltd. Share Price Today - Ashapuri Gold Ornament Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUFc1VWdEMFc2N0xzU1VUUHpKeDZPQlVyNDBpeTMxcjBrSDNhV3ZwZkJOSEtldG8zME1mTEZZX01mSXVTTzZkNnNoOFZVQ0hxaUZCOFJzR1hoUzJsSmxyQWRkc1JNUV9GT2J4MnV2VlRSY2lhVVpGSUx3MWtVX0FneF9lV19lN2hMSVFaa29B?oc=5",
-          "source": "CNBC TV18",
-          "published": "2026-01-18 12:32 UTC"
         }
       ]
     },
@@ -297,12 +266,12 @@
       "research_score": 6.2,
       "review_as_of": "2026-08-31",
       "market": {
-        "price": 7.06,
-        "previous_close": 6.92,
-        "change_pct": 2.023121387283222,
-        "market_cap": 1903245824.0,
-        "trailing_pe": 11.03125,
-        "price_to_book": 0.8144901,
+        "price": 6.78,
+        "previous_close": 7.06,
+        "change_pct": -3.966005665722372,
+        "market_cap": 1827763072.0,
+        "trailing_pe": 10.593751,
+        "price_to_book": 0.78218734,
         "return_on_equity": 0.07097,
         "debt_to_equity_pct": 76.617,
         "operating_cash_flow": 1089889024.0,
@@ -310,12 +279,11 @@
         "fifty_two_week_low": 6.41,
         "fifty_two_week_high": 8.77,
         "currency": "INR",
-        "fetched_at": "2026-12-29T18:17:15+00:00",
+        "fetched_at": "2026-12-30T18:01:40+00:00",
         "price_source": "Yahoo Finance adjusted trading history",
         "data_quality_warning": null
       },
       "price_history": [
-        7.24,
         7.02,
         7.24,
         7.31,
@@ -404,7 +372,8 @@
         7.34,
         6.94,
         6.92,
-        7.06
+        7.06,
+        6.78
       ],
       "thesis": [
         "Infrastructure business with renewable/solar exposure.",
